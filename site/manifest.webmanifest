@@ -1,0 +1,21 @@
+{
+  "name": "Quality Wala",
+  "short_name": "Quality Wala",
+  "description": "Where Variety Meets Quality \u2014 order on WhatsApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e4d35",
+  "theme_color": "#14402c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
