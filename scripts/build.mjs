@@ -29,7 +29,10 @@ const SHOP = {
   wa: '919261134567',
   maps: 'https://maps.app.goo.gl/Gr9o5ivbYhJ6XiDk7',
   insta: 'https://instagram.com/qualitywala.aklera',
-  minOrder: 500,
+  minOrder: 150,
+  freeDelivery: 500,
+  deliveryFee: 35,
+  pin: '326033',
 };
 // Same aisle list as the shop app (English name, Hindi name).
 const AISLES = [
@@ -259,7 +262,7 @@ function foot() {
   <span>${SHOP.tagline}</span>
   <span><a href="${SHOP.maps}" target="_blank" rel="noopener">${SHOP.street}, ${SHOP.town}</a></span>
   <span><a href="tel:${SHOP.phone}">${SHOP.phoneShow}</a> · <a href="https://wa.me/${SHOP.wa}" target="_blank" rel="noopener">WhatsApp</a> · <a href="${SHOP.insta}" target="_blank" rel="noopener">Instagram</a></span>
-  <span><a href="/products/">All products</a></span>
+  <span><a href="/products/">All products</a> · <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
 </div></footer>
 </body>
 </html>
@@ -329,7 +332,7 @@ ${crumbsHTML(crumbs)}
     </div>
     <div class="info">
       <span><b>Home delivery in Aklera</b> · Shop pickup · Cash or UPI</span>
-      <span>Minimum order ${rupees(SHOP.minOrder)}. The shop confirms stock and the final bill on WhatsApp.</span>
+      <span>Minimum order ${rupees(SHOP.minOrder)}. Free delivery on orders of ${rupees(SHOP.freeDelivery)}+, else ${rupees(SHOP.deliveryFee)}. <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
       <span><a href="${SHOP.maps}" target="_blank" rel="noopener">${SHOP.street}, ${SHOP.town}</a> · <a href="tel:${SHOP.phone}">${SHOP.phoneShow}</a></span>
     </div>
     <p class="about">${esc(p.name)}${p.brand ? ` from ${esc(p.brand)}` : ''} is available at Quality Wala, ${SHOP.town} (${SHOP.district}, ${SHOP.state}) in the <a href="${aisleUrl.replace(SITE, '')}">${esc(p.aisle)}</a> aisle${hi ? `<span class="hi">${esc(hi)}</span>` : ''}${others.length ? `, also listed under ${others.join(', ')}` : ''}.${p.priced.length > 1 ? ` Sizes: ${esc(sizes)}.` : ''}</p>
@@ -465,10 +468,37 @@ ${items.join('\n')}
   return { out, count: items.length, skipped };
 }
 
+// ── DELIVERY & RETURNS PAGE (linked from Merchant Center) ──
+function policyPage() {
+  const url = `${SITE}/delivery-and-returns/`;
+  return head({ title: 'Delivery & Returns | Quality Wala, Aklera', desc: `Home delivery in Aklera in 0–2 days. Free on orders of ${rupees(SHOP.freeDelivery)}+, ${rupees(SHOP.deliveryFee)} below. Damaged, expired or wrong items are replaced or refunded.`, url, jsonld: [crumbsLD([['Home', SITE + '/'], ['Delivery & returns', url]])] }) + `
+${crumbsHTML([['Home', SITE + '/'], ['Delivery & returns', url]])}
+<h1>Delivery &amp; returns</h1>
+<p class="sub">Quality Wala, ${SHOP.street}, ${SHOP.town} · Last updated ${new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+<div class="info" style="font-size:14.5px;color:#334139;gap:8px">
+  <b style="font-size:16px">Delivery</b>
+  <span>• We deliver to homes in ${SHOP.town} (PIN ${SHOP.pin}).</span>
+  <span>• Orders are delivered within 0–2 days, usually the same day.</span>
+  <span>• Minimum order: ${rupees(SHOP.minOrder)}.</span>
+  <span>• Delivery is <b>free</b> on orders of ${rupees(SHOP.freeDelivery)} or more. Orders below ${rupees(SHOP.freeDelivery)} have a ${rupees(SHOP.deliveryFee)} delivery charge.</span>
+  <span>• Pickup from the shop is always free.</span>
+  <span>• Pay by cash or UPI on delivery or pickup. The shop confirms stock and the final bill on WhatsApp before delivery.</span>
+</div>
+<div class="info" style="font-size:14.5px;color:#334139;gap:8px;margin-top:14px">
+  <b style="font-size:16px">Returns &amp; replacements</b>
+  <span>• If an item reaches you <b>damaged, defective, expired or wrong</b> because of our mistake, we will <b>replace it or refund it</b>.</span>
+  <span>• Please tell us at delivery, or on WhatsApp within 24 hours of delivery, with a photo of the item.</span>
+  <span>• We can't take back items for other reasons, such as a change of mind, opened or used items, or damage after delivery.</span>
+  <span>• Refunds are given in cash or by UPI.</span>
+</div>
+<div class="btns"><a class="btn wa" href="https://wa.me/${SHOP.wa}" target="_blank" rel="noopener">${ICON.wa} WhatsApp the shop</a><a class="btn main" href="tel:${SHOP.phone}">Call ${SHOP.phoneShow}</a></div>
+` + foot();
+}
+
 // ── 8. SITEMAP / ROBOTS / 404 ──────────────────────────
 function sitemap(D) {
   const u = (loc, extra = '') => `<url><loc>${xml(loc)}</loc><lastmod>${TODAY}</lastmod>${extra}</url>`;
-  const urls = [u(SITE + '/'), u(SITE + '/products/')]
+  const urls = [u(SITE + '/'), u(SITE + '/products/'), u(SITE + '/delivery-and-returns/')]
     .concat(D.aisleList.map(a => u(`${SITE}/c/${a.slug}/`)))
     .concat(D.brandList.map(b => u(`${SITE}/b/${b.slug}/`)))
     .concat(D.products.map(p => u(p.url, p.img ? `<image:image><image:loc>${xml(thumb(p.img, 800))}</image:loc></image:image>` : '')));
@@ -501,6 +531,7 @@ write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
 write('404.html', head({ title: 'Page not found | Quality Wala', desc: 'This page is not available.', url: SITE + '/' }) +
   `<h1 style="margin-top:28px">This page isn't here</h1><p class="sub">The product may have been removed or renamed.</p><div class="btns"><a class="btn main" href="/">${ICON.cart} Open the shop</a><a class="btn wa" href="/products/">See all products</a></div>` + foot());
 write('.nojekyll', '');
+write('delivery-and-returns/index.html', policyPage());
 
 console.log(`Built ${D.products.length} product pages, ${D.aisleList.length} aisle pages, ${D.brandList.length} brand pages.`);
 console.log(`Merchant feed: ${F.count} items (skipped: ${F.skipped.noImage} without image, ${F.skipped.noPrice} without price).`);
