@@ -123,6 +123,11 @@ function build(text) {
     let s = slugify(p.name), n = 2; while (used.has(s)) s = slugify(p.name) + '-' + n++;
     used.add(s); p.slug = s; p.url = `${SITE}/p/${s}/`;
     p.variants.sort((a, b) => (a.price || 1e9) - (b.price || 1e9));
+    // A pack without a size in the sheet is named by its price ("₹45 pack") when the product has several packs.
+    for (const v of p.variants) {
+      v.label = v.size || (p.variants.length > 1 && v.price > 0 ? `${rupees(v.price)} pack` : '');
+      v.query = v.size ? `?size=${encodeURIComponent(v.size)}` : (p.variants.length > 1 && v.price > 0 ? `?price=${v.price}` : '');
+    }
     p.available = p.variants.some(v => v.inStock);
     p.priced = p.variants.filter(v => v.price > 0);
     p.aisle = p.places[0][0]; p.filter = p.places[0][1];
@@ -280,7 +285,7 @@ const sortCards = list => list.slice().sort((a, b) => b.available - a.available 
 function productPage(p, D) {
   const aisleUrl = `${SITE}/c/${D.aisleSlug[p.aisle]}/`;
   const crumbs = [['Home', SITE + '/'], [p.aisle, aisleUrl], [p.name, p.url]];
-  const sizes = p.priced.map(v => `${v.size ? v.size + ' ' : ''}${rupees(v.price)}`).join(', ');
+  const sizes = p.priced.map(v => v.size ? `${v.size} ${rupees(v.price)}` : rupees(v.price)).join(', ');
   const hi = HI[p.aisle] ? ` (${HI[p.aisle]})` : '';
   const title = `${p.name}${p.priced.length === 1 && p.priced[0].size ? ' ' + p.priced[0].size : ''} – Price in Aklera | Quality Wala`;
   const desc = trunc(`Buy ${p.name}${p.brand ? ' (' + p.brand + ')' : ''} at Quality Wala, Aklera, Jhalawar.${sizes ? ' ' + sizes + '.' : ''} Home delivery in Aklera or shop pickup. Order on WhatsApp.`, 160);
@@ -293,8 +298,8 @@ function productPage(p, D) {
     description: `${p.name}${p.brand ? ' by ' + p.brand : ''}, available at Quality Wala, Aklera (Jhalawar, Rajasthan).`,
     ...(p.priced.length ? {
       offers: p.priced.map(v => ({
-        '@type': 'Offer', name: [p.name, v.size].filter(Boolean).join(' '),
-        url: v.size ? `${p.url}?size=${encodeURIComponent(v.size)}` : p.url,
+        '@type': 'Offer', name: [p.name, v.label].filter(Boolean).join(' '),
+        url: p.url + v.query,
         price: v.price.toFixed(2), priceCurrency: 'INR', availability: avail(v),
         itemCondition: 'https://schema.org/NewCondition',
         seller: { '@type': 'Organization', name: SHOP.name },
@@ -302,7 +307,7 @@ function productPage(p, D) {
     } : {}),
   };
   const first = p.variants.find(v => v.inStock && v.price > 0) || p.priced[0] || p.variants[0];
-  const varBtns = p.variants.map((v, i) => `<button type="button" class="var${v === first ? ' sel' : ''}${v.inStock ? '' : ' oos'}" data-size="${esc(v.size)}" data-price="${v.price}" data-stock="${v.inStock ? 1 : 0}"><b>${esc(v.size || 'Standard')}</b><span>${v.price > 0 ? rupees(v.price) : 'Ask price'}</span></button>`).join('');
+  const varBtns = p.variants.map((v, i) => `<button type="button" class="var${v === first ? ' sel' : ''}${v.inStock ? '' : ' oos'}" data-size="${esc(v.size)}" data-label="${esc(v.label)}" data-price="${v.price}" data-stock="${v.inStock ? 1 : 0}"><b>${esc(v.label || 'Standard')}</b><span>${v.price > 0 ? rupees(v.price) : 'Ask price'}</span></button>`).join('');
   const related = sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && x.places.some(pl => pl[1] === p.filter))).slice(0, 10);
   const relatedMore = related.length < 10 ? sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && !related.includes(x))).slice(0, 10 - related.length) : [];
   const waText = v => `Hi Quality Wala, I want to order: ${p.name}${v && v.size ? ' ' + v.size : ''}${v && v.price ? ' (' + rupees(v.price) + ')' : ''}`;
@@ -315,7 +320,7 @@ ${crumbsHTML(crumbs)}
   <div>
     ${p.brand ? `<a class="brand" href="/b/${D.brandSlug[p.brand]}/">${esc(p.brand)}</a>` : ''}
     <h1>${esc(p.name)}</h1>
-    <div class="big" id="price">${first && first.price > 0 ? rupees(first.price) : 'Ask for price'}<small id="psize">${esc(first && first.size || '')}</small></div>
+    <div class="big" id="price">${first && first.price > 0 ? rupees(first.price) : 'Ask for price'}<small id="psize">${esc(first && first.label || '')}</small></div>
     <div class="stock ${first && first.inStock ? 'in' : 'out'}" id="stock">${first && first.inStock ? 'In stock at the shop' : 'Out of stock right now'}</div>
     ${p.variants.length > 1 ? `<div class="vlabel">Choose size</div><div class="vars" id="vars">${varBtns}</div>` : ''}
     <div class="btns">
@@ -339,13 +344,14 @@ ${related.length + relatedMore.length ? `<h2>More in ${esc(p.filter && p.filter 
     [].forEach.call(vars.children,function(x){x.classList.toggle('sel',x===b)});
     var price=+b.dataset.price, size=b.dataset.size, ok=b.dataset.stock==='1';
     document.getElementById('price').firstChild.nodeValue=price>0?fmt(price):'Ask for price';
-    document.getElementById('psize').textContent=size;
+    document.getElementById('psize').textContent=b.dataset.label;
     var s=document.getElementById('stock'); s.className='stock '+(ok?'in':'out'); s.textContent=ok?'In stock at the shop':'Out of stock right now';
     document.getElementById('wa').href='https://wa.me/${SHOP.wa}?text='+encodeURIComponent('Hi Quality Wala, I want to order: '+name+(size?' '+size:'')+(price>0?' ('+fmt(price)+')':''));
   }
   vars.addEventListener('click',function(e){var b=e.target.closest('.var'); if(b) choose(b);});
-  var want=new URLSearchParams(location.search).get('size');
+  var qs=new URLSearchParams(location.search), want=qs.get('size'), wantPrice=qs.get('price');
   if(want){[].some.call(vars.children,function(b){if(b.dataset.size.toLowerCase()===want.toLowerCase()){choose(b);return true}});}
+  else if(wantPrice){[].some.call(vars.children,function(b){if(!b.dataset.size&&+b.dataset.price===+wantPrice){choose(b);return true}});}
 })();
 </script>
 ` + foot();
@@ -419,18 +425,23 @@ function shopIndex(D) {
 function feed(D) {
   const items = [];
   const skipped = { noPrice: 0, noImage: 0 };
+  const usedIds = new Set();
   for (const p of D.products) {
     if (!p.img) { skipped.noImage += p.priced.length || 1; continue; }
     if (!p.priced.length) { skipped.noPrice++; continue; }
     for (const v of p.priced) {
-      let id = v.size ? `${p.slug}-${slugify(v.size)}` : p.slug;
+      // IDs must be unique, or Merchant Center keeps only one of the clashing items.
+      let id = v.label ? `${p.slug}-${slugify(v.label)}` : p.slug;
+      if (usedIds.has(id)) id = `${id}-rs${String(v.price).replace('.', '-')}`;
+      for (let n = 2; usedIds.has(id); n++) id = id.replace(/-\d+$/, '') + '-' + n;
       if (id.length > 50) id = id.slice(0, 41) + '-' + crypto.createHash('md5').update(id).digest('hex').slice(0, 8);
-      const title = trunc([p.name, v.size].filter(Boolean).join(' '), 150);
+      usedIds.add(id);
+      const title = trunc([p.name, v.label].filter(Boolean).join(' '), 150);
       items.push(`<item>
 <g:id>${xml(id)}</g:id>
 <title>${xml(title)}</title>
 <description>${xml(`${title}${p.brand ? ' by ' + p.brand : ''}. Available at Quality Wala, Aklera (Jhalawar, Rajasthan). Home delivery in Aklera or shop pickup, order on WhatsApp.`)}</description>
-<link>${xml(v.size ? `${p.url}?size=${encodeURIComponent(v.size)}` : p.url)}</link>
+<link>${xml(p.url + v.query)}</link>
 <g:image_link>${xml(p.img)}</g:image_link>
 <g:availability>${v.inStock ? 'in_stock' : 'out_of_stock'}</g:availability>
 <g:price>${v.price.toFixed(2)} INR</g:price>
