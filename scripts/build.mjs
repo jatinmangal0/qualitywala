@@ -95,8 +95,24 @@ async function getCSV() {
 }
 
 // ── 2. TURN ROWS INTO PRODUCTS (same rules as the shop app) ──
+// Finds each column by its header name (same rules as the shop app), so columns can be added or moved.
+// Rows come out as: name, category, filters, brands, stock, price, size, image, brand name, offer price.
+function sheetRows(text) {
+  const all = parseCSV(text).map(r => r.map(x => (x || '').trim()));
+  const head = (all[0] || []).map(x => x.toLowerCase());
+  const col = (tests, fallback) => { for (const t of tests) { const i = head.findIndex(t); if (i >= 0) return i; } return fallback; };
+  const at = [
+    col([x => x.includes('product')], 0), col([x => x.includes('categor')], 1), col([x => x.includes('filter')], 2),
+    col([x => x === 'brands' || x === 'brand'], 3), col([x => x.includes('stock')], 4),
+    col([x => x === 'price' || x === 'mrp' || x === 'price (₹)'], 5), col([x => x.includes('weight') || x.includes('size')], 6),
+    col([x => x.includes('image') || x.includes('photo')], 7), col([x => x.includes('brand name')], 8), col([x => x.includes('offer')], -1),
+  ];
+  return all.slice(1).map(r => at.map(i => i >= 0 ? (r[i] || '') : ''));
+}
+const money = s => { const m = (s || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 0; };
+
 function build(text) {
-  const rows = parseCSV(text).slice(1).map(r => r.map(x => (x || '').trim()));
+  const rows = sheetRows(text);
   const byName = new Map();
   for (const c of rows) {
     const name = c[0]; const cats = split(c[1]);
@@ -105,8 +121,8 @@ function build(text) {
     const filters = split(c[2]);
     const brand = c[3] || c[8] || '';
     const inStock = /^(yes|y|true)$/i.test(c[4] || '');
-    const pm = (c[5] || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/);
-    const price = pm ? parseFloat(pm[0]) : 0;
+    const mrp = money(c[5]), offer = money(c[9]);
+    const price = offer > 0 && (!mrp || offer < mrp) ? offer : mrp;   // offer price wins when it is lower
     const size = c[6] || '';
     const img = /^https?:\/\//i.test(c[7] || '') ? c[7] : '';
     const key = name.toLowerCase();
@@ -116,7 +132,7 @@ function build(text) {
     if (!p.brand && brand) p.brand = brand;
     cats.forEach((a, i) => { const f = pick(filters, i); if (!p.places.some(x => x[0] === a && x[1] === f)) p.places.push([a, f]); });
     const same = p.variants.find(v => v.size === size && v.price === price);
-    if (!same) p.variants.push({ size, price, inStock });
+    if (!same) p.variants.push({ size, price, mrp: price < mrp ? mrp : 0, inStock });
     else if (inStock) same.inStock = true;
   }
   const products = [...byName.values()];
@@ -310,7 +326,7 @@ function productPage(p, D) {
     } : {}),
   };
   const first = p.variants.find(v => v.inStock && v.price > 0) || p.priced[0] || p.variants[0];
-  const varBtns = p.variants.map((v, i) => `<button type="button" class="var${v === first ? ' sel' : ''}${v.inStock ? '' : ' oos'}" data-size="${esc(v.size)}" data-label="${esc(v.label)}" data-price="${v.price}" data-stock="${v.inStock ? 1 : 0}"><b>${esc(v.label || 'Standard')}</b><span>${v.price > 0 ? rupees(v.price) : 'Ask price'}</span></button>`).join('');
+  const varBtns = p.variants.map((v, i) => `<button type="button" class="var${v === first ? ' sel' : ''}${v.inStock ? '' : ' oos'}" data-size="${esc(v.size)}" data-label="${esc(v.label)}" data-price="${v.price}" data-mrp="${v.mrp || 0}" data-stock="${v.inStock ? 1 : 0}"><b>${esc(v.label || 'Standard')}</b><span>${v.price > 0 ? rupees(v.price) : 'Ask price'}</span></button>`).join('');
   const related = sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && x.places.some(pl => pl[1] === p.filter))).slice(0, 10);
   const relatedMore = related.length < 10 ? sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && !related.includes(x))).slice(0, 10 - related.length) : [];
   const waText = v => `Hi Quality Wala, I want to order: ${p.name}${v && v.size ? ' ' + v.size : ''}${v && v.price ? ' (' + rupees(v.price) + ')' : ''}`;
@@ -323,7 +339,7 @@ ${crumbsHTML(crumbs)}
   <div>
     ${p.brand ? `<a class="brand" href="/b/${D.brandSlug[p.brand]}/">${esc(p.brand)}</a>` : ''}
     <h1>${esc(p.name)}</h1>
-    <div class="big" id="price">${first && first.price > 0 ? rupees(first.price) : 'Ask for price'}<small id="psize">${esc(first && first.label || '')}</small></div>
+    <div class="big" id="price">${first && first.price > 0 ? rupees(first.price) : 'Ask for price'}<s id="pmrp" style="font-size:16px;color:var(--muted);font-weight:600;margin-left:8px">${first && first.mrp ? rupees(first.mrp) : ''}</s><small id="psize">${esc(first && first.label || '')}</small></div>
     <div class="stock ${first && first.inStock ? 'in' : 'out'}" id="stock">${first && first.inStock ? 'In stock at the shop' : 'Out of stock right now'}</div>
     ${p.variants.length > 1 ? `<div class="vlabel">Choose size</div><div class="vars" id="vars">${varBtns}</div>` : ''}
     <div class="btns">
@@ -348,6 +364,7 @@ ${related.length + relatedMore.length ? `<h2>More in ${esc(p.filter && p.filter 
     var price=+b.dataset.price, size=b.dataset.size, ok=b.dataset.stock==='1';
     document.getElementById('price').firstChild.nodeValue=price>0?fmt(price):'Ask for price';
     document.getElementById('psize').textContent=b.dataset.label;
+    document.getElementById('pmrp').textContent=+b.dataset.mrp?fmt(+b.dataset.mrp):'';
     var s=document.getElementById('stock'); s.className='stock '+(ok?'in':'out'); s.textContent=ok?'In stock at the shop':'Out of stock right now';
     document.getElementById('wa').href='https://wa.me/${SHOP.wa}?text='+encodeURIComponent('Hi Quality Wala, I want to order: '+name+(size?' '+size:'')+(price>0?' ('+fmt(price)+')':''));
   }
@@ -447,7 +464,7 @@ function feed(D) {
 <link>${xml(p.url + v.query)}</link>
 <g:image_link>${xml(p.img)}</g:image_link>
 <g:availability>${v.inStock ? 'in_stock' : 'out_of_stock'}</g:availability>
-<g:price>${v.price.toFixed(2)} INR</g:price>
+<g:price>${(v.mrp || v.price).toFixed(2)} INR</g:price>${v.mrp ? `\n<g:sale_price>${v.price.toFixed(2)} INR</g:sale_price>` : ''}
 ${p.brand ? `<g:brand>${xml(p.brand)}</g:brand>\n` : ''}<g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
 <g:item_group_id>${xml(p.slug.slice(0, 50))}</g:item_group_id>

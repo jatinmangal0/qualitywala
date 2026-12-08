@@ -735,8 +735,23 @@ function parseCSV(text) {
 const split = s => (s || '').split(',').map(x => x.trim()).filter(Boolean);   // names never contain commas
 const pick = (list, i) => list.length === 1 ? list[0] : (list[i] || '');
 
+// Finds each column by its header name, so columns can be added or moved in the sheet.
+// Every row comes out in one fixed order: name, category, filters, brands, stock, price, size, image, brand name, offer price.
+function sheetRows(text) {
+  const all = parseCSV(text).map(r => r.map(x => (x || '').trim()));
+  const head = (all[0] || []).map(x => x.toLowerCase());
+  const col = (tests, fallback) => { for (const t of tests) { const i = head.findIndex(t); if (i >= 0) return i; } return fallback; };
+  const at = [
+    col([x => x.includes('product')], 0), col([x => x.includes('categor')], 1), col([x => x.includes('filter')], 2),
+    col([x => x === 'brands' || x === 'brand'], 3), col([x => x.includes('stock')], 4),
+    col([x => x === 'price' || x === 'mrp' || x === 'price (₹)'], 5), col([x => x.includes('weight') || x.includes('size')], 6),
+    col([x => x.includes('image') || x.includes('photo')], 7), col([x => x.includes('brand name')], 8), col([x => x.includes('offer')], -1)
+  ];
+  return all.slice(1).map(r => at.map(i => i >= 0 ? (r[i] || '') : ''));
+}
+const money = s => { const m = (s || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 0; };
 function build(text) {
-  const rows = parseCSV(text).slice(1).map(r => r.map(x => (x || '').trim()));
+  const rows = sheetRows(text);
   const byKey = {}; const prods = []; const baskets = [];
   for (const c of rows) {
     const name = c[0]; const cats = split(c[1]);
@@ -750,8 +765,8 @@ function build(text) {
     const brand = c[3] || c[8] || '';
     const stock = (c[4] || '').toLowerCase();
     const inStock = stock === 'yes' || stock === 'y' || stock === 'true';
-    const pm = (c[5] || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/);
-    const price = pm ? parseFloat(pm[0]) : 0;
+    const mrp = money(c[5]), offer = money(c[9]);
+    const price = offer > 0 && (!mrp || offer < mrp) ? offer : mrp;   // offer price wins when it is lower
     const size = c[6] || '';
     const img = /^https?:\/\//i.test(c[7] || '') ? c[7] : '';
     const places = cats.map((a, i) => [a, pick(filters, i)]);
@@ -760,7 +775,7 @@ function build(text) {
     if (!p) { p = byKey[key] = { id: prods.length, name, brand, img, variants: [], places }; prods.push(p); }
     if (!p.img && img) p.img = img;
     if (!p.brand && brand) p.brand = brand;
-    if (!p.variants.some(v => v.size === size && v.price === price)) p.variants.push({ size, price, inStock });
+    if (!p.variants.some(v => v.size === size && v.price === price)) p.variants.push({ size, price, mrp: price < mrp ? mrp : 0, inStock });
     else if (inStock) p.variants.find(v => v.size === size && v.price === price).inStock = true;
   }
   const aisles = {}; const brands = {};
@@ -1001,7 +1016,7 @@ function paintCard(el, p, ticked) {
   } else sizes.hidden = true;
   const pr = el.querySelector('.price');
   pr.className = 'price' + (v.price > 0 ? '' : ' ask');
-  pr.innerHTML = v.price > 0 ? `${rupees(v.price)}${p.variants.length === 1 && v.size ? `<small>${h(v.size)}</small>` : ''}` : 'Ask price';
+  pr.innerHTML = v.price > 0 ? `${rupees(v.price)}${v.mrp ? ` <s style="opacity:.55;font-weight:600;font-size:.8em">${rupees(v.mrp)}</s>` : ''}${p.variants.length === 1 && v.size ? `<small>${h(v.size)}</small>` : ''}` : 'Ask price';
   const ctl = el.querySelector('.ctl');
   const k = cartKey(p.name, v.size, v.price), q = (cart[k] || {}).qty || 0;
   if (!v.inStock) ctl.innerHTML = '<span class="addbtn dis">Out</span>';
