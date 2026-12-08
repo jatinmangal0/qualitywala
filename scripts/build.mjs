@@ -20,7 +20,7 @@ const SHOP = {
   name: 'Quality Wala',
   nameHi: 'क्वालिटी वाला',
   tagline: 'Where Variety Meets Quality',
-  street: 'Shop No. 6, Agrawal Dharmshala',
+  street: 'Shop No. 6, Agrawal Dharamshala, Ridhi Sidhi Nagar',
   town: 'Aklera',
   district: 'Jhalawar',
   state: 'Rajasthan',
