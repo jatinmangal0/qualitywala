@@ -300,6 +300,29 @@ function card(p) {
 }
 const sortCards = list => list.slice().sort((a, b) => b.available - a.available || (!!b.img - !!a.img) || a.name.localeCompare(b.name));
 
+// ── PRODUCT DESCRIPTIONS (used on product pages, in Google's structured data and in the Merchant feed) ──
+// What kind of product it is, by sub-category ("Filters" column), so the text reads naturally.
+const KIND = {
+  'Chocolates': 'chocolate', 'Toffee & Candy': 'toffee / candy', 'Butter & Dahi': 'dairy product', 'Paneer & Cheese': 'paneer / cheese',
+  'Milk & Ghee': 'dairy product', 'Biscuits & Cookies': 'biscuit / cookie', 'Cake & Rolls': 'cake', 'Cream Biscuits': 'cream biscuit',
+  'Rusk & Toast': 'rusk / toast', 'Family Pack': 'family-pack ice cream', 'Cup': 'ice cream cup', 'Stick': 'ice cream stick',
+  'Cone': 'ice cream cone', 'Ice-cream Cake': 'ice cream cake', 'Cold Drinks': 'cold drink', 'Lassi & Shakes': 'milk drink',
+  'Fruit Pulp': 'fruit pulp', 'Juice': 'fruit juice', 'Sharbat & Syrup': 'sharbat / syrup', 'Namkeen & Bhujia': 'namkeen',
+  'Chips': 'chips', 'Mathri & Khakhra': 'khakhra / mathri', 'Frozen Snacks': 'frozen snack', 'Frozen Veg': 'frozen vegetable',
+  'Sauce & Ketchup': 'sauce', 'Achar': 'pickle (achar)', 'Jam & Spreads': 'spread', 'Tea': 'tea', 'Coffee': 'coffee',
+  'Gajak & Chikki': 'gajak / chikki', 'Mithai': 'mithai (Indian sweet)', 'Shrikhand': 'shrikhand', 'Pasta & Seviyan': 'pasta / seviyan',
+  'Noodles': 'instant noodles', 'Mukhwas & Supari': 'mukhwas', 'Churan': 'churan', 'Baking Items': 'baking ingredient',
+  'Dal & Rice': 'dal / rice', 'Dry Fruits & Seeds': 'dry fruit / seeds',
+};
+function describe(p, v) {
+  const kind = KIND[p.filter] || (p.filter && p.filter !== 'Others' ? p.filter.toLowerCase() : p.aisle.toLowerCase());
+  const hi = HI[p.aisle] ? ` (${HI[p.aisle]})` : '';
+  const packs = p.priced.length > 1 ? ` Available in ${p.priced.length} packs: ${p.priced.map(x => x.size ? `${x.size} at ${rupees(x.price)}` : rupees(x.price)).join(', ')}.` : '';
+  const one = v ? ` This pack: ${[v.size, v.price ? rupees(v.price) + (v.mrp ? ` (MRP ${rupees(v.mrp)})` : '') : ''].filter(Boolean).join(', ')}.` : '';
+  return `${p.name}${p.brand && !p.name.toLowerCase().startsWith(p.brand.toLowerCase()) ? ` by ${p.brand}` : ''} – ${kind}${p.brand ? ` from ${p.brand}` : ''}, in the ${p.aisle}${hi} section at Quality Wala, a grocery and snacks shop in ${SHOP.town}, ${SHOP.district} (${SHOP.state}).${one}${packs} `
+    + `Order on qualitywala.co.in or WhatsApp for home delivery in ${SHOP.town} within 0–2 days (free on orders of ${rupees(SHOP.freeDelivery)}+), or pick up from the shop. Pay by cash or UPI.`;
+}
+
 // ── 4. PRODUCT PAGE ────────────────────────────────────
 function productPage(p, D) {
   const aisleUrl = `${SITE}/c/${D.aisleSlug[p.aisle]}/`;
@@ -314,7 +337,7 @@ function productPage(p, D) {
     ...(p.img ? { image: [thumb(p.img, 800)] } : {}),
     ...(p.brand ? { brand: { '@type': 'Brand', name: p.brand } } : {}),
     category: [p.aisle, p.filter].filter(Boolean).join(' > '),
-    description: `${p.name}${p.brand ? ' by ' + p.brand : ''}, available at Quality Wala, Aklera (Jhalawar, Rajasthan).`,
+    description: describe(p),
     ...(p.priced.length ? {
       offers: p.priced.map(v => ({
         '@type': 'Offer', name: [p.name, v.label].filter(Boolean).join(' '),
@@ -351,7 +374,7 @@ ${crumbsHTML(crumbs)}
       <span>Minimum order ${rupees(SHOP.minOrder)}. Free delivery on orders of ${rupees(SHOP.freeDelivery)}+, else ${rupees(SHOP.deliveryFee)}. <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
       <span><a href="${SHOP.maps}" target="_blank" rel="noopener">${SHOP.street}, ${SHOP.town}</a> · <a href="tel:${SHOP.phone}">${SHOP.phoneShow}</a></span>
     </div>
-    <p class="about">${esc(p.name)}${p.brand ? ` from ${esc(p.brand)}` : ''} is available at Quality Wala, ${SHOP.town} (${SHOP.district}, ${SHOP.state}) in the <a href="${aisleUrl.replace(SITE, '')}">${esc(p.aisle)}</a> aisle${hi ? `<span class="hi">${esc(hi)}</span>` : ''}${others.length ? `, also listed under ${others.join(', ')}` : ''}.${p.priced.length > 1 ? ` Sizes: ${esc(sizes)}.` : ''}</p>
+    <p class="about">${esc(describe(p))} <a href="${aisleUrl.replace(SITE, '')}">More ${esc(p.aisle)} →</a></p>
   </div>
 </article>
 ${related.length + relatedMore.length ? `<h2>More in ${esc(p.filter && p.filter !== 'Others' ? p.filter : p.aisle)}</h2><div class="grid">${related.concat(relatedMore).map(card).join('')}</div>` : ''}
@@ -460,7 +483,7 @@ function feed(D) {
       items.push(`<item>
 <g:id>${xml(id)}</g:id>
 <title>${xml(title)}</title>
-<description>${xml(`${title}${p.brand ? ' by ' + p.brand : ''}. Available at Quality Wala, Aklera (Jhalawar, Rajasthan). Home delivery in Aklera or shop pickup, order on WhatsApp.`)}</description>
+<description>${xml(describe(p, v))}</description>
 <link>${xml(p.url + v.query)}</link>
 <g:image_link>${xml(p.img)}</g:image_link>
 <g:availability>${v.inStock ? 'in_stock' : 'out_of_stock'}</g:availability>
