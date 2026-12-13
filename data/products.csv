@@ -14,11 +14,11 @@ Amul Butter Cookies,Biscuits & Cakes,Biscuits & Cookies,Amul,Yes,10,,40g,https:/
 Amul Butter Cookies,Biscuits & Cakes,Biscuits & Cookies,Amul,Yes,85,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541050/images_uzphba.jpg
 Amul Butter Cookies Gold,Biscuits & Cakes,Biscuits & Cookies,Amul,Yes,20,,,
 Amul Butter Khakhra,Namkeen & Chips,Mathri & Khakhra,Amul,Yes,95,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541088/images_rsi1n2.jpg
+Amul Butter Milk Masti,Cold Drinks & Juice,Lassi & Shakes,Amul,No,15,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541206/images_riqc6q.jpg
 Amul Butter Scotch (1+1),Ice-cream,Family Pack,Amul,Yes,270,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780978449/amul-butterscotch_ptvpdt.jpg
 Amul Butter Scotch Gold,Ice-cream,Family Pack,Amul,Yes,175,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780978787/download_kzsv7h.jpg
-Amul Butter Milk Masti,Cold Drinks & Juice,Lassi & Shakes,Amul,No,15,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541206/images_riqc6q.jpg
 Amul Cashew Cookies,Biscuits & Cakes,Biscuits & Cookies,Amul,Yes,20,,,
-Amul IC Cassatta,Ice-cream,Others,Amul,Yes,60,,150ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541347/images_ouwmml.jpg
+Amul Cheese Block,Dairy,Paneer & Cheese,,No,,,500g,
 Amul Cheese Cube,Dairy,Paneer & Cheese,Amul,No,20,,25g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541256/images_aopgb9.jpg
 Amul Cheese Slices,Dairy,Paneer & Cheese,Amul,No,15,,15g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541268/images_ihzrw0.jpg
 Amul Cheese Spread (Plain),Dairy,Paneer & Cheese,Amul,Yes,120,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541290/images_ycixt1.jpg
@@ -105,6 +105,7 @@ Amul IC Cake Black Forest,Ice-cream,Ice-cream Cake,Amul,Yes,350,,500ml,https://r
 Amul IC Cake Dark Choccolate,Ice-cream,Ice-cream Cake,Amul,Yes,290,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794730989/amul-ic-cake-dark-choccolate.png
 Amul IC Cake Golden Fantas,Ice-cream,Ice-cream Cake,Amul,Yes,325,,500ml,
 Amul IC Cake Neapol,Ice-cream,Ice-cream Cake,Amul,Yes,450,,1.5L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794730995/amul-ic-cake-neapol.png
+Amul IC Cassatta,Ice-cream,Others,Amul,Yes,60,,150ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784541347/images_ouwmml.jpg
 Amul IC Cup Afghan Dry Fruit,Ice-cream,Cup,Amul,Yes,25,,100ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780980594/40344395_1-amul-afghan-dry-fruit-ice-cream_qeiujy.png
 Amul IC Cup Butter Scotch,Ice-cream,Cup,Amul,Yes,20,,100ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780982408/125-ml-amul-butterscotch-bliss-jumbo-cup_h60mia.jpg
 Amul IC FP Afghan Dry Fruit 1+1,Ice-cream,Family Pack,Amul,Yes,320,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780977638/1-1712856415787_eaerj1.webp
@@ -207,7 +208,7 @@ Amul Milk Rusk,Biscuits & Cakes,Rusk & Toast,Amul,No,45,,200g,https://res.cloudi
 Amul Milk Shake Badam,Cold Drinks & Juice,Lassi & Shakes,Amul,No,50,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784642949/images_jk4hty.jpg
 Amul Milk Shake Banana,Cold Drinks & Juice,Lassi & Shakes,Amul,No,30,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806476/images_aefyfo.jpg
 Amul Milk Shake Butter Scotch,Cold Drinks & Juice,Lassi & Shakes,Amul,No,25,,180ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806481/images_l6rpx3.jpg
-Amul Mithai Mate,Dairy,Cream & Whitener,,Yes,68,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542082/images_nbpjr1.jpg
+Amul Mithai Mate,Dairy,Cream,Amul,Yes,68,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542082/images_nbpjr1.jpg
 Amul Mithai Mate,Dairy,Cream,Amul,Yes,126,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542082/images_nbpjr1.jpg
 Amul Organic Chana Daal,Kirana & Baking,Dal & Rice,Amul,Yes,75,,500g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731098/amul-organic-chana-daal.png
 Amul Organic Sona Masoori Rice,Kirana & Baking,Dal & Rice,Amul,Yes,105,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731099/amul-organic-sona-masoori-rice.png
@@ -302,38 +303,29 @@ Amul Vanilla,Ice-cream,Cup,Amul,Yes,10,,55ml,https://res.cloudinary.com/dtxmwywk
 Amul Vanilla,Ice-cream,Cup,Amul,Yes,15,,100ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780983600/download_s5xkby.jpg
 Amul Vanilla (Sugar-free),Ice-cream,Cup,Amul,Yes,40,,125ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1780983603/download_jae6ej.jpg
 Amul Vanilla Gold,Ice-cream,Family Pack,Amul,Yes,155,,750ml,
-Annkoot Athana Mirchi,Sauce & Pickle,Achar,,No,50,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732166/annkoot-athana-mirchi.jpg
-Annkoot Chana Lahsun Papad,Namkeen & Chips,Mathri & Khakhra,,No,120,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732168/annkoot-chana-lahsun-papad.jpg
-Annkoot Chana Papad,Namkeen & Chips,Mathri & Khakhra,,No,112,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732170/annkoot-chana-papad.jpg
-Annkoot Papad,Namkeen & Chips,Mathri & Khakhra,,No,,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732172/annkoot-papad.jpg
-Annkoot Papad,Namkeen & Chips,Mathri & Khakhra,,No,,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732172/annkoot-papad.jpg
-Annkoot Papad Churi,Namkeen & Chips,Mathri & Khakhra,,No,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732174/annkoot-papad-churi.jpg
-Annkoot Punjabi Papad,Namkeen & Chips,Mathri & Khakhra,,No,72,,200g,
-Appy Fizz,Cold Drinks & Juice,Cold Drinks,Appy Fizz,Yes,10,,,
-Arancia Green Olive,Sauce & Pickle,Olives & Canned,,No,,,350g,
-Baba Elaichi,Churan & Mukhwas,Mukhwas & Supari,,No,10,,,
-Baba Elaichi,Churan & Mukhwas,Mukhwas & Supari,,No,5,,,
-Bag With Transparent Front,,,,No,,,,
-Bailley Water Bottel,Cold Drinks & Juice,Water,,No,,,1L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
-Bailley Water Bottel,Cold Drinks & Juice,Water,,No,,,250ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
-Bailley Water Bottel,Cold Drinks & Juice,Water,,No,,,2L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
+Annkoot Athana Mirchi,Sauce & Pickle,Achar,Annkoot,Yes,50,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732166/annkoot-athana-mirchi.jpg
+Annkoot Chana Lahsun Papad,Namkeen & Chips,Mathri & Khakhra,Annkoot,Yes,120,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732168/annkoot-chana-lahsun-papad.jpg
+Annkoot Chana Papad,Namkeen & Chips,Mathri & Khakhra,Annkoot,Yes,112,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732170/annkoot-chana-papad.jpg
+Annkoot Punjabi Papad,Namkeen & Chips,Mathri & Khakhra,Annkoot,Yes,72,,200g,
+Baba Elaichi,Churan & Mukhwas,Mukhwas & Supari,Baba,No,10,,,
+Baba Elaichi,Churan & Mukhwas,Mukhwas & Supari,Baba,No,5,,,
+Bailley Water Bottel,Cold Drinks & Juice,Water,Bailley,No,,,1L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
+Bailley Water Bottel,Cold Drinks & Juice,Water,Bailley,No,,,250ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
+Bailley Water Bottel,Cold Drinks & Juice,Water,Bailley,No,,,2L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732184/bailley-water-bottel.jpg
 Balaji Aloo Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391070/images_auu1ys.jpg
 Balaji Banana Chips,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392487/images_asxw8q.jpg
-Balaji Bhujia Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391094/images_jmc0cf.jpg
-Balaji Bhujiya,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391094/images_jmc0cf.jpg
 Balaji Chana Daal,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391140/images_iclccm.jpg
 Balaji Chana Jor Garam,Namkeen & Chips,Mathri & Khakhra,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392445/images_f7kg5k.jpg
 Balaji Chana Jor Garam,Namkeen & Chips,Mathri & Khakhra,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392445/images_f7kg5k.jpg
 Balaji Chana Jor Garam,Namkeen & Chips,Mathri & Khakhra,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392445/images_f7kg5k.jpg
-Balaji Chana Jor Garam,Namkeen & Chips,Mathri & Khakhra,Balaji,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392445/images_f7kg5k.jpg
 Balaji Chips Chat Chaska,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391434/images_l9ksdh.jpg
 Balaji Chips Chat Chaska,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391434/images_l9ksdh.jpg
 Balaji Chips Cream & Onion,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391455/images_sjko4a.jpg
 Balaji Chips Cream & Onion,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391455/images_sjko4a.jpg
-Balaji Chips Crunchex Chili Tadka,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391522/images_hgpk9c.jpg
-Balaji Chips Crunchex Chili Tadka ,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391470/images_clhfga.jpg
 Balaji Chips Crunchex Chili Lemon,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391483/Crunchem_Chilli_Lemon_Wafers_Carousal_01_7a8ce67d-cfba-41ee-95d4-4c4ef68f10c6_jkybph.webp
 Balaji Chips Crunchex Chili Lemon,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391470/images_clhfga.jpg
+Balaji Chips Crunchex Chili Tadka,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391522/images_hgpk9c.jpg
+Balaji Chips Crunchex Chili Tadka ,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391470/images_clhfga.jpg
 Balaji Chips Crunchex Mirch Masala,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391577/images_p8xka4.jpg
 Balaji Chips Crunchex Mirch Masala,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391577/images_p8xka4.jpg
 Balaji Chips Crunchex Salted,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391586/images_vqhfoc.jpg
@@ -345,23 +337,15 @@ Balaji Chips Rumbles Pudina,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https
 Balaji Chips Rumbles Pudina,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391642/images_mismhg.jpg
 Balaji Chips Tomato,Namkeen & Chips,Chips & Wafers,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391522/images_hgpk9c.jpg
 Balaji Chips Tomato,Namkeen & Chips,Chips & Wafers,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391684/images_e6ewxy.jpg
-Balaji Cream Wafer Chocolate,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391892/images_x66qt8.jpg
-Balaji Cream Wafer Coconut,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391897/images_pqi0ql.jpg
-Balaji Cream Wafer Strawberry,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391904/images_ttjo1i.jpg
-Balaji Cream Wafer Vanilla,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391911/images_ubipjw.jpg
-Balaji Cream Wafers Orange,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391953/images_c66thd.jpg
 Balaji Dum Bar,Chocolates & Toffees,Wafer Bars,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391973/images_kmbrce.jpg
 Balaji Farali Chevdo,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,50,,235g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392110/images_weapte.jpg
 Balaji Gathiya,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392139/images_yi2eue.jpg
 Balaji Gathiya,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392139/images_yi2eue.jpg
-Balaji Gathiya,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,60,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392139/images_yi2eue.jpg
-Balaji Gippi Noodles,Noodles & Pasta,Noodles,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392219/images_ccjleb.jpg
-Balaji Gippi Noodles,Noodles & Pasta,Noodles,Balaji,Yes,65,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392219/images_ccjleb.jpg
 Balaji Gippi Noodles Hot,Noodles & Pasta,Noodles,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392234/images_fbxucx.jpg
 Balaji Jeera Khakhra,Namkeen & Chips,Mathri & Khakhra,Balaji,Yes,40,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392311/images_zpmyaz.jpg
+Balaji Khatta Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391174/images_y4cqow.jpg
+Balaji Khatta Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391174/images_y4cqow.jpg
 Balaji Khatta Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391174/images_y4cqow.jpg
-Balaji Khatta Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391174/images_y4cqow.jpg
-Balaji Khatta Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,Yes,90,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391174/images_y4cqow.jpg
 Balaji Masala Chana,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,
 Balaji Masala Chokdi,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,
 Balaji Masala Khakhra,Namkeen & Chips,Mathri & Khakhra,Balaji,No,40,,200g,
@@ -369,28 +353,25 @@ Balaji Masala Sev Murmura,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,10,,,https:
 Balaji Masala Sev Murmura,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732192/balaji-masala-sev-murmura.jpg
 Balaji Methi Khakhra,Namkeen & Chips,Mathri & Khakhra,Balaji,No,40,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732194/balaji-methi-khakhra.jpg
 Balaji Nachoz,Namkeen & Chips,Kurkure & Puffs,Balaji,No,10,,,
-Balaji Nimboo Candy,Chocolates & Toffees,Toffee & Candy,Balaji,No,1,,,
 Balaji Noodle Stick,Namkeen & Chips,Mathri & Khakhra,Balaji,No,5,,,
-Balaji Olee Choco Stick,Biscuits & Cakes,Cream Biscuits,Balaji,No,5,,,
 Balaji Papadi,Namkeen & Chips,Mathri & Khakhra,Balaji,No,5,,,
 Balaji Papadi Gathiya,Namkeen & Chips,Mathri & Khakhra,Balaji,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732206/balaji-papadi-gathiya.jpg
 Balaji Papdi,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,
 Balaji Punjabi Tadka,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732209/balaji-punjabi-tadka.jpg
 Balaji Punjabi Tadka,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732209/balaji-punjabi-tadka.jpg
-Balaji Ratlami,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
-Balaji Ratlami,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
+Balaji Ratlami Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
+Balaji Ratlami Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
 Balaji Ratlami Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
-Balaji Ratlami Sev,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391188/images_yde5jq.jpg
 Balaji Sev Murmura,Namkeen & Chips,Mathri & Khakhra,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391203/images_pjc6zk.jpg
 Balaji Singh Bhujiya,Namkeen & Chips,Peanuts & Nuts,Balaji,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391301/images_ipvupy.jpg
 Balaji Tikha Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391281/images_t5qi3x.jpg
 Balaji Tikha Metha Mix,Namkeen & Chips,Namkeen & Bhujia,Balaji,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391281/images_t5qi3x.jpg
 Balaji Wheels,Namkeen & Chips,Kurkure & Puffs,Balaji,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784391368/images_xf686b.jpg
-Bambino Ginger Garlic Paste,Sauce & Pickle,Jam & Spreads,Bambino,No,70,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732212/bambino-ginger-garlic-paste.png
-Bambino Ginger Garlic Paste,Sauce & Pickle,Jam & Spreads,Bambino,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732212/bambino-ginger-garlic-paste.png
+Bambino Ginger Garlic Paste,Sauce & Pickle,Jam & Spreads,Bambino,No,5,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732212/bambino-ginger-garlic-paste.png
+Bambino Ginger Garlic Paste,Sauce & Pickle,Jam & Spreads,Bambino,No,70,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732212/bambino-ginger-garlic-paste.png
 Bambino Instant Sevai Kheer,Noodles & Pasta,Soup & Instant Mix,Bambino,No,10,,35g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732215/bambino-instant-sevai-kheer-2.jpg
-Bambino Moments Seviyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,20,,130g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732218/bambino-moments-seviyan-1.png
 Bambino Pasta Masala,Masale,Pizza & Chinese Masala,Bambino,No,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732220/bambino-pasta-masala-1.jpg
+Bambino Seviyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,20,,130g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732218/bambino-moments-seviyan-1.png
 Bambino Sivyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732224/bambino-sivyan.png
 Bambino Sivyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732224/bambino-sivyan.png
 Bambino Sivyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,55,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732224/bambino-sivyan.png
@@ -404,8 +385,6 @@ Bambino Suji Pasta Spiral,Noodles & Pasta,Pasta & Seviyan,Bambino,No,150,,1 Kg,
 Bambino Thin Sivyan,Noodles & Pasta,Pasta & Seviyan,Bambino,No,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732247/bambino-thin-sivyan.png
 Bambino Vermicelli,Noodles & Pasta,Pasta & Seviyan,Bambino,No,20,,160g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732250/bambino-vermicelli.jpg
 Bambino Vermicelli Roasted,Noodles & Pasta,Pasta & Seviyan,Bambino,No,25,,160g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732252/bambino-vermicelli-roasted.jpg
-Barf Ki Silli,Ice-cream,Others,,No,,,,
-Barone,,,,No,10,,,
 Basket 4x4,,,,No,80,,,
 Basket 6x6,,,,No,100,,,
 Basket 8x8,,,,No,130,,,
@@ -414,21 +393,17 @@ Basket Boat 2,,,,No,180,,,
 Basket Boat 3,,,,No,240,,,
 Basket Hexa 10x10,,,,No,240,,,
 Basket Hexa 7x7,,,,No,160,,,
-Bauli Spyroll,Biscuits & Cakes,Cake & Rolls,,No,15,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732260/bauli-spyroll.png
-Bhujialalaji Masala Boondi,Namkeen & Chips,Namkeen & Bhujia,,No,60,,150g,
-Bhujialalaji Plain Boondi,Namkeen & Chips,Namkeen & Bhujia,,No,60,,150g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732265/bhujialalaji-plain-boondi.jpg
 Bikaji Ajwain Cookies,Biscuits & Cakes,Biscuits & Cookies,Bikaji,Yes,65,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784198952/03_-cookies_400gm_25-x-15-x-5.5cm_ajwain_-fop_lg5ubb.png
 Bikaji Aloo Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,10,,40g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200800/shopping_nohcb5.webp
-Bikaji Aloo Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,58,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200800/shopping_nohcb5.webp
-Bikaji Aloo Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,115,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200800/shopping_nohcb5.webp
-Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,62,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
-Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,120,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
-Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,320,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
+Bikaji Aloo Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,64,60,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200800/shopping_nohcb5.webp
+Bikaji Aloo Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,120,110,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200800/shopping_nohcb5.webp
+Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,64,60,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
+Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,120,110,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
+Bikaji Bhujia,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,350,250,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200831/shopping_xws4zd.webp
 Bikaji Chai Puri,Namkeen & Chips,Mathri & Khakhra,Bikaji,Yes,100,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201335/images_lgepjc.jpg
-Bikaji Korean Chilli ,Namkeen & Chips,Chips & Wafers,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201424/images_zgwf8g.jpg
 Bikaji Chips Salted,Namkeen & Chips,Chips & Wafers,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201444/images_byju4k.jpg
 Bikaji Chips Tomato,Namkeen & Chips,Chips & Wafers,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201462/images_x8iwjz.jpg
-Bikaji Chopati Bhel,Namkeen & Chips,Mathri & Khakhra,Bikaji,Yes,49,,110g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201595/images_zqtfp3.jpg
+Bikaji Chopati Bhel,Namkeen & Chips,Mathri & Khakhra,Bikaji,Yes,50,40,110g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201595/images_zqtfp3.jpg
 Bikaji Cocktail Nut Mix,Namkeen & Chips,Peanuts & Nuts,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201688/images_orlysd.jpg
 Bikaji Crushed Nuts,Namkeen & Chips,Peanuts & Nuts,Bikaji,Yes,10,,,
 Bikaji Dry Kachori,Namkeen & Chips,Mathri & Khakhra,Bikaji,Yes,100,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201749/images_xibgyz.jpg
@@ -445,6 +420,7 @@ Bikaji Kesar Baati,Mithai & Gajak,Mithai,Bikaji,Yes,265,,1.25 Kg,https://res.clo
 Bikaji Kesar Badam Cookies,Biscuits & Cakes,Biscuits & Cookies,Bikaji,Yes,75,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199100/kesar-badam-cookies-400g_q9sfba.png
 Bikaji Khatta-Meetha,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,58,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200913/images_ma7dwk.jpg
 Bikaji Khatta-Meetha,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,115,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200913/images_ma7dwk.jpg
+Bikaji Korean Chilli ,Namkeen & Chips,Chips & Wafers,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784201424/images_zgwf8g.jpg
 Bikaji Kuch Kuch,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200926/images_fcl70h.jpg
 Bikaji Kuch Kuch,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,20,,48g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200926/images_fcl70h.jpg
 Bikaji Kuch Kuch,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,62,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784200926/images_fcl70h.jpg
@@ -479,49 +455,34 @@ Bikaji Soya Stick,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,10,,,https://res.c
 Bikaji Soya Stick,Namkeen & Chips,Namkeen & Bhujia,Bikaji,Yes,80,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202479/images_tn9x9a.jpg
 Bikaji Trikoni Matthi,Namkeen & Chips,Mathri & Khakhra,Bikaji,Yes,100,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202539/images_ks1wwh.jpg
 Bingo Tedhe Medhe,Namkeen & Chips,Kurkure & Puffs,Bingo,Yes,20,,,
-Bisleri Soda,Cold Drinks & Juice,Cold Drinks,Bisleri,No,20,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806562/images_xdxlbr.jpg
-Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,No,,,1L,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
-Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,No,,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
-Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,No,,,2L,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
-Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,No,,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
-Bliss Luxury Collection,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gifts",,No,220,,200g,
+Bisleri Soda,Cold Drinks & Juice,Cold Drinks,Bisleri,Yes,20,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806562/images_xdxlbr.jpg
+Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,Yes,6,,200ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
+Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,Yes,10,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
+Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,Yes,20,,1ltr,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
+Bisleri Water Bottel,Cold Drinks & Juice,Water,Bisleri,Yes,30,,2ltr,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784202618/images_x6tlsh.jpg
 Boomer,Chocolates & Toffees,Chewing Gum,Boomer,No,10,,,
 Boomer Krunch,Chocolates & Toffees,Chewing Gum,Boomer,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732272/boomer-krunch.jpg
-Bourborn,Biscuits & Cakes,Cream Biscuits,Britannia,No,10,,,
-BP Vadilal American Nuts,Ice-cream,Family Pack,Vadilal,No,,,5L,
-BP Vadilal Butter Scotch,Ice-cream,Family Pack,Vadilal,No,,,5L,
-Brar Broccoli,Frozen,Frozen Veg,,No,,,500g,
-Brar Green Peas,Frozen,Frozen Veg,,No,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732285/brar-green-peas.png
-Brar Mix Veg,Frozen,Frozen Veg,,No,200,,1 Kg,
-Brar Sweet Corn,Frozen,Frozen Veg,,No,200,,1 Kg,
-Britannia 50-50 Classic,Biscuits & Cakes,Biscuits & Cookies,Britannia,No,10,,,
-Britannia 50-50 Maska Chaska,Biscuits & Cakes,Biscuits & Cookies,Britannia,No,10,,,
-Britannia Good Day,Biscuits & Cakes,Biscuits & Cookies,Britannia,No,36,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732296/britannia-good-day.jpg
+Brar Broccoli,Frozen,Frozen Veg,Brar,No,,,500g,
+Brar Green Peas,Frozen,Frozen Veg,Brar,No,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732285/brar-green-peas.png
+Brar Mix Veg,Frozen,Frozen Veg,Brar,No,200,,1 Kg,
+Brar Sweet Corn,Frozen,Frozen Veg,Brar,No,200,,1 Kg,
+Britannia 50-50 Classic,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,
+Britannia 50-50 Maska Chaska,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,
+Britannia Bourborn,Biscuits & Cakes,Cream Biscuits,Britannia,No,10,,,
 Britannia Good Day Butter,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731150/britannia-good-day-butter.webp
 Britannia Good Day Butter,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731150/britannia-good-day-butter.webp
 Britannia Good Day Cashew,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731155/britannia-good-day-cashew.png
 Britannia Good Day Cashew,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731155/britannia-good-day-cashew.png
-Britannia Good Day g,Biscuits & Cakes,Biscuits & Cookies,Britannia,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732298/britannia-good-day-g.jpg
 Britannia Good Day Pista Badam,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731161/britannia-good-day-pista-badam-1.png
 Britannia Good Day Pista Badam,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,49,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731161/britannia-good-day-pista-badam-1.png
 Britannia Jim Jam,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731164/britannia-jim-jam.jpg
 Britannia Jim Jam,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731164/britannia-jim-jam.jpg
 Britannia Jim Jam,Biscuits & Cakes,Cream Biscuits,Britannia,Yes,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731164/britannia-jim-jam.jpg
-Britannia Little Heart,Biscuits & Cakes,Cream Biscuits,Britannia,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732306/britannia-little-heart.jpg
-Britannia Little Heart,Biscuits & Cakes,Cream Biscuits,Britannia,No,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732306/britannia-little-heart.jpg
-Britannia Nice Time,Biscuits & Cakes,Biscuits & Cookies,Britannia,No,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732310/britannia-nice-time.jpg
+Britannia Little Heart,Biscuits & Cakes,Cream Biscuits,Britannia,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732306/britannia-little-heart.jpg
+Britannia Little Heart,Biscuits & Cakes,Cream Biscuits,Britannia,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732306/britannia-little-heart.jpg
 Britannia Nutri Choice,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,50,,,
 Britannia Pure Magic Choco Stars,Biscuits & Cakes,Biscuits & Cookies,Britannia,Yes,120,,306g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731174/britannia-pure-magic-choco-stars-2.png
-Bru Instant Coffee,Tea & Coffee,Coffee,Bru,No,175,,50g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732312/bru-instant-coffee.jpg
-BS Keral Banana Chips,Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732314/bs-keral-banana-chips.jpg
-BS Keral Banana Chips,Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,75,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732314/bs-keral-banana-chips.jpg
-BS Keral Banana Chips,Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,90,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732314/bs-keral-banana-chips.jpg
-BS Keral Banana Chips (Cocon),Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,150,,150g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732316/bs-keral-banana-chips-cocon.jpg
-BS Keral Banana Chips (Desi),Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,125,,150g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732319/bs-keral-banana-chips-desi-1.jpg
-BS Keral Banana Chips (Origi),Namkeen & Chips,Chips & Wafers,Beyond Snacks,No,125,,150g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732321/bs-keral-banana-chips-origi.jpg
-Burger Bun Pkt,Biscuits & Cakes,Bread & Pav,,No,,,,
-Butter Rusk,Biscuits & Cakes,Rusk & Toast,,No,75,,,
-Butter Rusk 75/,Biscuits & Cakes,Rusk & Toast,,No,,,,
+Bru Instant Coffee,Tea & Coffee,Coffee,Bru,Yes,175,,50g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732312/bru-instant-coffee.jpg
 Cadbury 5 Star,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781163999/download_lsr060.jpg
 Cadbury 5 Star,Chocolates & Toffees,Chocolates,Cadbury,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781163999/download_lsr060.jpg
 Cadbury 5 Star 3D,Chocolates & Toffees,Chocolates,Cadbury,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781163987/download_hdzylb.png
@@ -537,7 +498,6 @@ Cadbury Celebrations,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gift
 Cadbury Celebrations,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gifts",Cadbury,Yes,575,,296g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784305680/images_fxsjfm.jpg
 Cadbury Chocobakes Cake,Biscuits & Cakes,Cake & Rolls,Cadbury,Yes,10,,,
 Cadbury Chocobakes Cookies,Biscuits & Cakes,Biscuits & Cookies,Cadbury,Yes,10,,,
-Cadbury Coco Powder,Kirana & Baking,Baking Items,Cadbury,No,275,,200g,
 Cadbury Cocoa Powder,Kirana & Baking,Baking Items,Cadbury,Yes,370,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784305866/images_r5ouck.jpg
 Cadbury Crispello,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164170/download_jzcwoa.jpg
 Cadbury Crispello,Chocolates & Toffees,Chocolates,Cadbury,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164170/download_jzcwoa.jpg
@@ -546,7 +506,7 @@ Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.
 Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164189/download_ydck5b.jpg
 Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164189/download_ydck5b.jpg
 Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164189/download_ydck5b.jpg
-Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,120,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164189/download_ydck5b.jpg
+Cadbury Dairy Milk,Chocolates & Toffees,Chocolates,Cadbury,Yes,130,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164189/download_ydck5b.jpg
 Cadbury Dairy Milk Crackle,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784305889/images_zpq1mh.jpg
 Cadbury Dairy Milk Crackle,Chocolates & Toffees,Chocolates,Cadbury,Yes,55,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784305889/images_zpq1mh.jpg
 Cadbury Dairy Milk Crackle,Chocolates & Toffees,Chocolates,Cadbury,Yes,100,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784305889/images_zpq1mh.jpg
@@ -554,11 +514,13 @@ Cadbury Dairy Milk Fruit N Nut,Chocolates & Toffees,Chocolates,Cadbury,Yes,55,,3
 Cadbury Dairy Milk Fruit N Nut,Chocolates & Toffees,Chocolates,Cadbury,Yes,105,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164580/download_ofkpil.jpg
 Cadbury Dairy Milk Roast Almond,Chocolates & Toffees,Chocolates,Cadbury,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731179/cadbury-dairy-milk-roast-almond.jpg
 Cadbury Dairy Milk Roast Almond,Chocolates & Toffees,Chocolates,Cadbury,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731179/cadbury-dairy-milk-roast-almond.jpg
+Cadbury Dairy Milk Roast Almond,Chocolates & Toffees,Chocolates,Cadbury,Yes,55,,36g,
 Cadbury Dairy Milk Silk,Chocolates & Toffees,Chocolates,Cadbury,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164192/download_fczano.jpg
 Cadbury Dairy Milk Silk,Chocolates & Toffees,Chocolates,Cadbury,Yes,58,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164192/download_fczano.jpg
 Cadbury Dairy Milk Silk,Chocolates & Toffees,Chocolates,Cadbury,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164192/download_fczano.jpg
 Cadbury Dairy Milk Silk,Chocolates & Toffees,Chocolates,Cadbury,Yes,230,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164192/download_fczano.jpg
 Cadbury Dairy Milk Silk,Chocolates & Toffees,Chocolates,Cadbury,No,230,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732334/cadbury-dairy-milk-silk.jpg
+Cadbury Dairy Milk Silk Brownie,Chocolates & Toffees,Chocolates,Cadbury,Yes,267,,140g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164916/download_hky1fy.jpg
 Cadbury Dairy Milk Silk Bubbly,Chocolates & Toffees,Chocolates,Cadbury,Yes,110,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164737/download_horria.jpg
 Cadbury Dairy Milk Silk Bubbly,Chocolates & Toffees,Chocolates,Cadbury,Yes,240,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164737/download_horria.jpg
 Cadbury Dairy Milk Silk Dessert,Chocolates & Toffees,Chocolates,Cadbury,Yes,140,,70g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164740/download_ffng7g.jpg
@@ -572,7 +534,7 @@ Cadbury Dairy Milk Silk Mousse,Chocolates & Toffees,Chocolates,Cadbury,Yes,100,,
 Cadbury Dairy Milk Silk Oreo,Chocolates & Toffees,Chocolates,Cadbury,Yes,65,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781165020/download_e7rmnl.jpg
 Cadbury Dairy Milk Silk Oreo,Chocolates & Toffees,Chocolates,Cadbury,Yes,110,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781165020/download_e7rmnl.jpg
 Cadbury Dairy Milk Silk Oreo,Chocolates & Toffees,Chocolates,Cadbury,Yes,215,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781165020/download_e7rmnl.jpg
-Cadbury Dairy MIlk Silk Oreo,Chocolates & Toffees,Chocolates,Cadbury,No,195,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732336/cadbury-dairy-milk-silk-oreo.jpg
+Cadbury Dairy MIlk Silk Oreo,Chocolates & Toffees,Chocolates,Cadbury,Yes,195,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732336/cadbury-dairy-milk-silk-oreo.jpg
 Cadbury Dairy Milk Silk Pralines,Chocolates & Toffees,Chocolates,Cadbury,Yes,525,,176g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237047/download_ngaomt.jpg
 Cadbury Dairy Milk Silk Roast Almond,Chocolates & Toffees,Chocolates,Cadbury,Yes,110,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237063/download_yplnh9.jpg
 Cadbury Fuse,Chocolates & Toffees,Chocolates,Cadbury,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164603/download_rphomz.jpg
@@ -582,7 +544,7 @@ Cadbury Gems,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.cloudi
 Cadbury Gems,Chocolates & Toffees,Chocolates,Cadbury,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164648/download_fxe5j0.jpg
 Cadbury Gems,Chocolates & Toffees,Chocolates,Cadbury,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164648/download_fxe5j0.jpg
 Cadbury Hot Chocolate,Chocolates & Toffees,Chocolates,Cadbury,Yes,275,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164651/download_xumftb.jpg
-Cadbury Lickables,Chocolates & Toffees,Chocolates,Cadbury,No,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732338/cadbury-lickables.jpg
+Cadbury Lickables,Chocolates & Toffees,Chocolates,Cadbury,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732338/cadbury-lickables.jpg
 Cadbury Mini Treats Silk,Chocolates & Toffees,Chocolates,Cadbury,Yes,240,,135g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237004/download_y80jwm.jpg
 Cadbury Nutties,Chocolates & Toffees,Chocolates,Cadbury,Yes,50,,30g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164891/download_sfmmbr.jpg
 Cadbury Oreo Chocolate,Biscuits & Cakes,Biscuits & Cookies,Cadbury,Yes,10,,,
@@ -592,49 +554,44 @@ Cadbury Oreo Gold,Biscuits & Cakes,Biscuits & Cookies,Cadbury,Yes,40,,,https://r
 Cadbury Oreo Toffee Crunch,Chocolates & Toffees,Chocolates,Cadbury,Yes,45,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731195/cadbury-oreo-toffee-crunch.png
 Cadbury Oreo Vanilla,Biscuits & Cakes,Biscuits & Cookies,Cadbury,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731199/cadbury-oreo-vanilla.png
 Cadbury Oreo Vanilla,Biscuits & Cakes,Biscuits & Cookies,Cadbury,Yes,40,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731199/cadbury-oreo-vanilla.png
-Cadbury Roast Almond,Chocolates & Toffees,Chocolates,Cadbury,Yes,55,,36g,
 Cadbury Shots,Chocolates & Toffees,Chocolates,Cadbury,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731202/cadbury-shots.jpg
 Cadbury Shots,Chocolates & Toffees,Chocolates,Cadbury,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731202/cadbury-shots.jpg
-Cadbury Silk Brownie,Chocolates & Toffees,Chocolates,Cadbury,Yes,267,,140g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781164916/download_hky1fy.jpg
 Cadbury Temptation Almond Treat,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gifts",Cadbury,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237088/download_rawifo.jpg
 Cadbury Temption Rum & Raisins,Chocolates & Toffees,Chocolates,Cadbury,Yes,140,,70g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237093/download_nq2jjy.jpg
-Campa Water Bottel Crate,Cold Drinks & Juice,Water,,No,,,1.5L,
-Campa Water Bottel Crate,Cold Drinks & Juice,Water,,No,,,750ml,
+Campa Water Bottel,Cold Drinks & Juice,Water,Campa,No,,,1.5L,
+Campa Water Bottel,Cold Drinks & Juice,Water,Campa,No,,,750ml,
 Catch Black Pepper Sprinkler,Masale,Ghar ke Masale,Catch,,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732345/catch-black-pepper-sprinkler-2.jpg
 Catch Black Salt Sprinkler,Masale,Ghar ke Masale,Catch,,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732351/catch-black-salt-sprinkler-1.png
 Catch Chat Masala Sprinkler,Masale,Ghar ke Masale,Catch,,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732354/catch-chat-masala-sprinkler-1.jpg
-CD Mentos Orange Flavour,Chocolates & Toffees,Toffee & Candy,Mentos,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732356/cd-mentos-orange-flavour.webp
-CD Mentos Rainbow,Chocolates & Toffees,Toffee & Candy,Mentos,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732359/cd-mentos-rainbow.jpg
-Amul Cheese Block,Dairy,Paneer & Cheese,,No,,,500g,
-Chef's Basket Pizza Pasta,Noodles & Pasta,Pasta & Seviyan,,No,60,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732364/chef-s-basket-pizza-pasta.png
-Chefs Basket Elbo Pasta,Noodles & Pasta,Pasta & Seviyan,,No,,,500g,
-Chia Seeds,Kirana & Baking,Dry Fruits & Seeds,,No,299,,,
+Chef's Basket Pizza Pasta,Noodles & Pasta,Pasta & Seviyan,Weikfield,No,60,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732364/chef-s-basket-pizza-pasta.png
+Chefs Basket Elbo Pasta,Noodles & Pasta,Pasta & Seviyan,Weikfield,No,,,500g,
 Ching Schzwan Fried Rice Masala,Masale,Pizza & Chinese Masala,Ching's,No,10,,20g,
-Chings Chowmein,Noodles & Pasta,Noodles,Ching's,No,30,,140g,
+Chings Chowmein,Noodles & Pasta,Noodles,Ching's,Yes,30,,140g,
 Chings Chowmein Masala,Masale,Pizza & Chinese Masala,Ching's,Yes,5,,7g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306751/images_nsdhsi.jpg
 Chings Fried Rice Masala,Masale,Pizza & Chinese Masala,Ching's,Yes,10,,20g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306779/images_ioyhgz.jpg
-Chings Hakka Noodles Masala,Masale,Pizza & Chinese Masala,Ching's,No,10,,20g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732384/chings-hakka-noodles-masala.png
-Chings Hot Garlic Noodles,Noodles & Pasta,Noodles,Ching's,No,80,,240g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732387/chings-hot-garlic-noodles.jpg
-Chings Manchurian Noodles,Noodles & Pasta,Noodles,Ching's,No,80,,240g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732392/chings-manchurian-noodles.png
+Chings Hakka Noodles Masala,Masale,Pizza & Chinese Masala,Ching's,Yes,10,,20g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732384/chings-hakka-noodles-masala.png
+Chings Hot Garlic Noodles,Noodles & Pasta,Noodles,Ching's,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732387/chings-hot-garlic-noodles.jpg
+Chings Manchurian Noodles,Noodles & Pasta,Noodles,Ching's,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732392/chings-manchurian-noodles.png
 Chings Paneer Chilli Masala,Masale,Pizza & Chinese Masala,Ching's,Yes,10,,20g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306836/images_tlpze0.jpg
-Chings Schezwan Chutney,Sauce & Pickle,Sauce & Ketchup,Ching's,No,10,,30g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732394/chings-schezwan-chutney-1.png
-Chings Schezwan Noodles,Noodles & Pasta,Noodles,Ching's,No,80,,240g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732399/chings-schezwan-noodles.png
-Chings Veg Hakka Noodles,Noodles & Pasta,Noodles,Ching's,No,30,,140g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732402/chings-veg-hakka-noodles.png
+Chings Schezwan Chutney,Sauce & Pickle,Sauce & Ketchup,Ching's,Yes,10,,30g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732394/chings-schezwan-chutney-1.png
+Chings Schezwan Noodles,Noodles & Pasta,Noodles,Ching's,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732399/chings-schezwan-noodles.png
+Chings Veg Hakka Noodles,Noodles & Pasta,Noodles,Ching's,Yes,30,,140g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732402/chings-veg-hakka-noodles.png
 Chings Veg Manchurian Masala,Masale,Pizza & Chinese Masala,Ching's,Yes,10,,20g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306842/images_je8xqz.jpg
-Chings Whole Wheat Noodles,Noodles & Pasta,Noodles,Ching's,No,100,,280g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732406/chings-whole-wheat-noodles.png
-Lottee Choco Pie Chocolate ,Biscuits & Cakes,Cake & Rolls,,No,20,,,
-Chocoz,Noodles & Pasta,Oats & Muesli,,No,,,250g,
-Coca Cola Zero Sugar,Cold Drinks & Juice,Cold Drinks,Coca-Cola,No,40,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732417/coca-cola-zero-sugar.jpg
+Chings Whole Wheat Noodles,Noodles & Pasta,Noodles,Ching's,Yes,100,,280g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732406/chings-whole-wheat-noodles.png
+Coca Cola Zero Sugar,Cold Drinks & Juice,Cold Drinks,Coca-Cola,yes,50,,350ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732417/coca-cola-zero-sugar.jpg
 Coke,Cold Drinks & Juice,Cold Drinks,Coca-Cola,No,40,,300ml,
+Cornitos Nacho Crisps Jalapeno,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731217/cornitos-nacho-crisps-jalapeno.jpg
+Cornitos Nacho Crisps Peri Peri ,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,
+Cornitos Nacho Crisps Tikka Masala,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731219/cornitos-nacho-crisps-tikka-masala-1.jpg
+Cornitos Nacho Crisps Tomato Mexicana,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731223/cornitos-nacho-crisps-tomato-mexicana.png
 Crax Biggies Cheese,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732425/crax-biggies-cheese.png
 Crax Chatpata Masal,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732428/crax-chatpata-masal.jpg
 Crax Curls Chatpata Masala,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732432/crax-curls-chatpata-masala-2.jpg
-Crax Curls Tomato Treat,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732436/crax-curls-tomato-treat-3.webp
 Crax Curls Cheese,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,
+Crax Curls Tomato Treat,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732436/crax-curls-tomato-treat-3.webp
 Crax Natkhat Classic ,Namkeen & Chips,Kurkure & Puffs,Crax,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732441/crax-natkhat-classic.png
 Crax Natkhat Masala,Namkeen & Chips,Kurkure & Puffs,Crax,No,60,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732444/crax-natkhat-masala-3.jpg
 Crax Ring Masala,Namkeen & Chips,Kurkure & Puffs,Crax,No,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732449/crax-ring-masala.png
-Cream Bell,Ice-cream,Others,Cream Bell,No,,,5L,
 Cremica Caterstar,Sauce & Pickle,Sauce & Ketchup,Cremica,No,250,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732459/cremica-caterstar.png
 Cremica Cheese Blend,Sauce & Pickle,Sauce & Ketchup,Cremica,No,271,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732464/cremica-cheese-blend.png
 Cremica Chilli Garlic Sauce,Sauce & Pickle,Sauce & Ketchup,Cremica,No,219,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732468/cremica-chilli-garlic-sauce.png
@@ -645,222 +602,59 @@ Cremica Pizza Pasta sauce,Sauce & Pickle,Sauce & Ketchup,Cremica,No,218,,1 Kg,ht
 Cremica Strawberry Crush,Cold Drinks & Juice,Sharbat & Syrup,Cremica,No,180,,,
 Cremica Tandoori,Sauce & Pickle,Mayo,Cremica,No,291,,1 Kg,
 Cremica Thousand,Sauce & Pickle,Mayo,Cremica,No,240,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732493/cremica-thousand.png
-CRMC Cheese Blend,Sauce & Pickle,Sauce & Ketchup,Cremica,No,271,,1 Kg,
-CRMC Chilli Gralic,Sauce & Pickle,Sauce & Ketchup,Cremica,No,235,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732500/crmc-chilli-gralic.png
-CRMC Pizza Pasta,Sauce & Pickle,Sauce & Ketchup,Cremica,No,255,,1 Kg,
-CRMC Salad Mayo,Sauce & Pickle,Mayo,Cremica,No,175,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732505/crmc-salad-mayo.png
-CRMC Tandoori,Sauce & Pickle,Mayo,Cremica,No,291,,1 Kg,
-Custard Apple (IC G),Ice-cream,Others,,No,,,,
-Custard Apple (M),Ice-cream,Others,,No,,,,
-Dabur Hajmola Anardana,Churan & Mukhwas,Hajmola & Churan,Dabur,No,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732519/dabur-hajmola-anardana.png
-Dabur Hajmola Anardana,Churan & Mukhwas,Hajmola & Churan,Dabur,No,70,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732519/dabur-hajmola-anardana.png
-Dabur Hajmola Candy,Churan & Mukhwas,Hajmola & Churan,Dabur,No,1,,,
-Dabur Hajmola Chat Cola,Churan & Mukhwas,Hajmola & Churan,Dabur,No,75,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732526/dabur-hajmola-chat-cola.png
-Dabur Hajmola Imli,Churan & Mukhwas,Hajmola & Churan,Dabur,No,20,,,
-Dabur Hajmola Imli,Churan & Mukhwas,Hajmola & Churan,Dabur,No,70,,,
-Dabur Hajmola Limcola,Churan & Mukhwas,Hajmola & Churan,Dabur,No,75,,,
-Dabur Hajmola Maha Candy,Churan & Mukhwas,Hajmola & Churan,Dabur,No,5,,,
-Dabur Hajmola Mr Aam,Churan & Mukhwas,Hajmola & Churan,Dabur,No,65,,,download%20139.jpg
-Dabur Hajmola Pudina,,,,No,20,,,download%20140.jpg
-Dabur Hajmola Pudina,,,,no,70,,,
-Dabur Hajmola Regular,Churan & Mukhwas,Hajmola & Churan,Dabur,No,20,,,download%20141.jpg
-Dabur Hajmola Regular,Churan & Mukhwas,Hajmola & Churan,Dabur,no,70,,,
-Dabur Hing Goli,Churan & Mukhwas,Hajmola & Churan,Dabur,No,45,,,
+Dabur Hajmola Anardana,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732519/dabur-hajmola-anardana.png
+Dabur Hajmola Anardana,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,70,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732519/dabur-hajmola-anardana.png
+Dabur Hajmola Chat Cola,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,75,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732526/dabur-hajmola-chat-cola.png
+Dabur Hajmola Imli,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,20,,,
+Dabur Hajmola Imli,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,70,,,
+Dabur Hajmola Limcola,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,75,,,
+Dabur Hajmola Mr Aam,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,70,,,download%20139.jpg
+Dabur Hajmola Pudina,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,20,,,download%20140.jpg
+Dabur Hajmola Pudina,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,70,,,
+Dabur Hajmola Regular,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,20,,,download%20141.jpg
+Dabur Hajmola Regular,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,70,,,
+Dabur Hing Goli,Churan & Mukhwas,Hajmola & Churan,Dabur,Yes,45,,,
 Dabur Imli Jar,Churan & Mukhwas,Imli & Chatpate,Dabur,No,160,,,
-Dahi Loose Kg,Dairy,Butter & Dahi,,No,,,,
-Dark Fantasy Choco Chips,Kirana & Baking,Baking Items,Sunfeast,No,160,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732550/dark-fantasy-choco-chips.png
-Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,Sunfeast,No,10,,,
-Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,Sunfeast,No,150,,230g,
-Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,Sunfeast,No,350,,,
-Dark Fantasy Choco Rolls,Biscuits & Cakes,Cake & Rolls,Sunfeast,No,5,,,
-DB Aam Choki,Churan & Mukhwas,Imli & Chatpate,,No,68,,100g,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-Del Monte Tomato Ketchup,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,95,,450g,
-Dela Sauce Pouch,Sauce & Pickle,Sauce & Ketchup,,No,100,,,
-Delmonte Burger Mayo,Sauce & Pickle,Mayo,Del Monte,No,,,1 Kg,
-Delmonte Chilli Garlic Chutney,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732755/delmonte-chilli-garlic-chutney.png
-Delmonte Creamy Cheese Blend,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732760/delmonte-creamy-cheese-blend.png
-Delmonte Food Kraft Mayo,Sauce & Pickle,Mayo,Del Monte,No,,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732763/delmonte-food-kraft-mayo.jpg
-Delmonte Fruit Cocktal,Sauce & Pickle,Olives & Canned,Del Monte,No,,,850g,
-Delmonte Mushroom,Sauce & Pickle,Olives & Canned,Del Monte,No,,,800g,
-Delmonte Olive Black,Sauce & Pickle,Olives & Canned,Del Monte,No,,,450g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732771/delmonte-olive-black.jpg
-Delmonte Olive Green,Sauce & Pickle,Olives & Canned,Del Monte,No,,,450g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732774/delmonte-olive-green.jpg
-Delmonte Pineapple Slice,Sauce & Pickle,Olives & Canned,Del Monte,No,,,836g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732776/delmonte-pineapple-slice.jpg
-Delmonte Pizza Pasta Sauce,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732779/delmonte-pizza-pasta-sauce.jpg
-Delmonte Schezwan Sauce,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,70,,190g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732783/delmonte-schezwan-sauce-2.png
-Delmonte Schzwan,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,,,1.1 Kg,
-Delmonte Smart Mayo,Sauce & Pickle,Mayo,Del Monte,No,125,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732790/delmonte-smart-mayo.png
-Delmonte Spaghetti,Noodles & Pasta,Pasta & Seviyan,Del Monte,No,190,,,
-Delmonte Tandoori,Sauce & Pickle,Mayo,Del Monte,No,,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732796/delmonte-tandoori.jpg
-Delmonte Tomato Ketchup,Sauce & Pickle,Sauce & Ketchup,Del Monte,No,130,,900g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732799/delmonte-tomato-ketchup.png
-Derby Chocolate,Chocolates & Toffees,Chocolates,,No,50,,,
-Derby Coconut Chocolate,Chocolates & Toffees,Chocolates,,No,1,,,
-DF Bourbon,Biscuits & Cakes,Cream Biscuits,Sunfeast,No,10,,,
-Diet Coke Can,Cold Drinks & Juice,Cold Drinks,Coca-Cola,No,40,,,
-Dobiee Imlee Blast (50),Chocolates & Toffees,Toffee & Candy,,No,50,,,
-Dry Fruit Paan,Churan & Mukhwas,Mukhwas & Supari,,No,20,,,
-DS Blue Lemonade F.lolipp,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-DS C Strawberry Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-DS Cherio,Chocolates & Toffees,Toffee & Candy,,No,1,,,
-DS Cherio Guavava 205u,Chocolates & Toffees,Toffee & Candy,,No,205,,,
-DS Cherio Litchi 205u,Chocolates & Toffees,Toffee & Candy,,No,205,,,
-DS Cherio Mango 205u,Chocolates & Toffees,Toffee & Candy,,No,205,,,
-DS Cherio Pineapple 205u,Chocolates & Toffees,Toffee & Candy,,No,205,,,
-DS Chocolate Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-DS Chocolate Vanilla Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-DS Imli 150u,Chocolates & Toffees,Toffee & Candy,,No,150,,,
-DS Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-DS Luvit Chocwich Choco 20u,Biscuits & Cakes,Cream Biscuits,,No,160,,,
-DS Luvit Chocwich Vanilla 20u,Biscuits & Cakes,Cream Biscuits,,No,160,,,
-DS Mango Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
+Dark Fantasy Choco Chips,Kirana & Baking,Baking Items,ITC,No,160,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732550/dark-fantasy-choco-chips.png
+Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,ITC,No,10,,,
+Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,ITC,No,150,,230g,
+Dark Fantasy Choco Fills,Biscuits & Cakes,Cream Biscuits,ITC,No,350,,,
+Dark Fantasy Choco Rolls,Biscuits & Cakes,Cake & Rolls,ITC,No,5,,,
 DS Pass Pass,Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,10,,,
 DS Pass Pass,Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,5,,,
 DS Pass Pass Fresh Mint,Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,5,,,
 DS Pass Pass Frutti Bits,Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,5,,,
 DS Pass Pass Hanger (18x5),Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,90,,,
 DS Pass Pass Rose MInt,Churan & Mukhwas,Mukhwas & Supari,Pass Pass,No,5,,,
-DS Peanut 10x10x 34g,Namkeen & Chips,Peanuts & Nuts,,No,10,,,
-DS Pinata Lolipop Pkt ( 48+9),Chocolates & Toffees,Toffee & Candy,,No,285,,,
-DS Pulse Masaladar Pack,Chocolates & Toffees,Toffee & Candy,Pulse,No,10,,,
-DS Pulse Peanut,Chocolates & Toffees,Toffee & Candy,Pulse,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732885/ds-pulse-peanut.png
-DS Pulse Shots,Chocolates & Toffees,Toffee & Candy,Pulse,No,5,,,
-DS Water Melon Lolipop,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-Dukes Sticks,Namkeen & Chips,Mathri & Khakhra,Dukes,No,180,,,
-Dukes Ticktime,Biscuits & Cakes,Biscuits & Cookies,Dukes,No,20,,,
 Dukes Waffy,Chocolates & Toffees,Wafer Bars,Dukes,No,10,,,
 Dukes Waffy,Chocolates & Toffees,Wafer Bars,Dukes,No,45,,,
-Elaichi Rusk,Biscuits & Cakes,Rusk & Toast,,Yes,75,,400g,
-Epik Chocolate Dressing,Sauce & Pickle,Jam & Spreads,,No,310,,1.3 Kg,
-Epik Continantal Sauce,Sauce & Pickle,Sauce & Ketchup,,No,,,4.8 Kg,
-Epik Dark Soya,Sauce & Pickle,Sauce & Ketchup,,No,85,,720g,
-Epik Eggless Mayo,Sauce & Pickle,Mayo,,No,120,,1 Kg,
-Epik Green Chilli,Sauce & Pickle,Sauce & Ketchup,,No,375,,4.8 Kg,
-Epik Green Chilli,Sauce & Pickle,Sauce & Ketchup,,No,85,,650g,
-Epik Ketchup Sachet,Sauce & Pickle,Sauce & Ketchup,,No,150,,,
-Epik Mayo Chef chioce,Sauce & Pickle,Mayo,,No,180,,1 Kg,
-Epik Pizza Pasta,Sauce & Pickle,Sauce & Ketchup,,No,200,,1 Kg,
-Epik Red Chilli,Sauce & Pickle,Sauce & Ketchup,,No,375,,4.8 Kg,
-Epik Red Chilli,Sauce & Pickle,Sauce & Ketchup,,No,85,,650g,
-Epik Salad Mayo,Sauce & Pickle,Mayo,,No,130,,1 Kg,
-Epik Soya Sauce,Sauce & Pickle,Sauce & Ketchup,,No,375,,4.8 Kg,
-Epik Tandoori Mayo,Sauce & Pickle,Mayo,,No,250,,1 Kg,
-Epik Vinegar,Sauce & Pickle,Sauce & Ketchup,,No,275,,5L,
-Epik Vinegar,Sauce & Pickle,Sauce & Ketchup,,No,65,,610ml,
-Everest Ginger Garlic Paste,Sauce & Pickle,Jam & Spreads,Everest,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732940/everest-ginger-garlic-paste.jpg
-Fabulous,,,,No,200,,200g,
-Falhari Wafers,Namkeen & Chips,Vrat (Falahari),,No,10,,,
-Fanta,Cold Drinks & Juice,Cold Drinks,Fanta,No,40,,300ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732945/fanta.jpg
 Ferrero Rocher,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gifts",Ferrero Rocher,No,169,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237419/download_bz50hf.jpg
 Ferrero Rocher Moments,"Chocolates & Toffees, Gifting","Chocolates, Chocolate Gifts",Ferrero Rocher,No,179,,10pcs,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237469/download_nmca1k.jpg
-Flavour 24 Mayo,Sauce & Pickle,Mayo,,No,110,,,
-Fru Jelly,Chocolates & Toffees,Toffee & Candy,,No,5,,,
-Fruit-tella Orange,Chocolates & Toffees,Toffee & Candy,,No,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237745/download_ghvbse.jpg
-Fruit-tella Strawberry,Chocolates & Toffees,Toffee & Candy,,No,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237752/download_fpirxw.png
-Frutins Baby Corn,Sauce & Pickle,Olives & Canned,,No,,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732951/frutins-baby-corn.jpg
-Frutins Mushroom P,Sauce & Pickle,Olives & Canned,,No,325,,800g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732953/frutins-mushroom-p.jpg
-Frutins Red Cherries,Sauce & Pickle,Olives & Canned,,No,300,,830g,
-FunTop Drinking Choc,Cold Drinks & Juice,Sharbat & Syrup,,No,65,,100g,
-FunTop Green Chilly,Sauce & Pickle,Sauce & Ketchup,,No,310,,4.8 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732960/funtop-green-chilly.jpg
-FunTop Green Chilly,Sauce & Pickle,Sauce & Ketchup,,No,85,,650g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732960/funtop-green-chilly.jpg
-FunTop Noodles,Noodles & Pasta,Noodles,,No,75,,700g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732964/funtop-noodles-2.jpg
-FunTop Pickel Classic,Sauce & Pickle,Achar,,No,,,5 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732968/funtop-pickel-classic.jpg
-FunTop Red Chilly,Sauce & Pickle,Sauce & Ketchup,,No,310,,5 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732972/funtop-red-chilly.jpg
-FunTop Red Chilly,Sauce & Pickle,Sauce & Ketchup,,No,85,,650g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732972/funtop-red-chilly.jpg
-FunTop Sachet 100pcs,Sauce & Pickle,Sauce & Ketchup,,No,,,8g,
-FunTop Sachet 72 p,Sauce & Pickle,Sauce & Ketchup,,No,72,,8g,
-FunTop Sauce,Sauce & Pickle,Sauce & Ketchup,,No,310,,4.8 Kg,
-FunTop Snack Sauce,Sauce & Pickle,Sauce & Ketchup,,No,,,950g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732983/funtop-snack-sauce.jpg
-FunTop Soya Sauce,Sauce & Pickle,Sauce & Ketchup,,No,310,,5 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732987/funtop-soya-sauce.jpg
-FunTop Soya Sauce,Sauce & Pickle,Sauce & Ketchup,,No,85,,750g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732987/funtop-soya-sauce.jpg
-FunTop Vinegar,Sauce & Pickle,Sauce & Ketchup,,No,310,,4.5L,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732990/funtop-vinegar.jpg
-FunTop Vinegar,Sauce & Pickle,Sauce & Ketchup,,No,62,,625ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732990/funtop-vinegar.jpg
-FunTrip Green Chilli,Sauce & Pickle,Sauce & Ketchup,,No,78,,650g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732992/funtrip-green-chilli.jpg
-FunTrip Red Chilli,Sauce & Pickle,Sauce & Ketchup,,No,70,,650g,
-FunTrip Sachet 8gx100,Sauce & Pickle,Sauce & Ketchup,,No,,,,
-FunTrip Sauce,Sauce & Pickle,Sauce & Ketchup,,No,375,,4.8 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733000/funtrip-sauce.jpg
-FunTrip Soya Sauce,Sauce & Pickle,Sauce & Ketchup,,No,70,,650g,
-Galaxy Milk Chocolate,Chocolates & Toffees,Chocolates,Galaxy,No,99,,,
-Ganesh Kearia Thandai 7003l 365/-,Cold Drinks & Juice,Sharbat & Syrup,,No,,,,
-GC Ajino Moto,Masale,Pizza & Chinese Masala,,No,,,500g,
-GC Mushroom But,Sauce & Pickle,Olives & Canned,,No,,,800g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733014/gc-mushroom-but.jpg
-GC Red Cherry,Sauce & Pickle,Olives & Canned,,No,,,840g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733015/gc-red-cherry.jpg
+Fru Jelly,Chocolates & Toffees,Toffee & Candy,Baba,No,5,,,
+Fruit-tella Orange,Chocolates & Toffees,Toffee & Candy,Perfetti,No,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237745/download_ghvbse.jpg
+Fruit-tella Strawberry,Chocolates & Toffees,Toffee & Candy,Perfetti,No,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237752/download_fpirxw.png
 Geef Magic Pop,Chocolates & Toffees,Toffee & Candy,,No,10,,,
-GFP Alphonso Mango Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Amla Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Amla Whole Fruit,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Chikoo Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Custard Apple (DM),Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Custard Apple (H),Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Custard Apple (HHH),Cold Drinks & Juice,Fruit Pulp,,No,,,,
-GFP Custard Apple Pulp (F),Cold Drinks & Juice,Fruit Pulp,,No,,,,
-Gift Hamper,Gifting,Gift Hamper,,No,,,,
-Girnar Green Tea,Tea & Coffee,Tea,,No,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733049/girnar-green-tea.jpg
-Girnar Green Tea 50b,Tea & Coffee,Tea,,No,490,,125g,
-Goodrich Choco Chips,Kirana & Baking,Baking Items,,No,400,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733053/goodrich-choco-chips.png
-Goodrich Choco Chips White,Kirana & Baking,Baking Items,,No,400,,1 Kg,
-Goodrich Chocolate Primix,Kirana & Baking,Baking Items,,No,70,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733078/goodrich-chocolate-primix-1.jpg
-Goodrich Delicia Whip Cream,Dairy,Cream,,No,315,,2 Kg,
-Goodrich Vanilla Primix,Kirana & Baking,Baking Items,,No,50,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733087/goodrich-vanilla-primix.png
-Goodrich White Compound,Kirana & Baking,Baking Items,,No,210,,500g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733090/goodrich-white-compound.png
-GR Choco Chips Dark,Kirana & Baking,Baking Items,,No,400,,1 Kg,
-GR Choco Chips White,Kirana & Baking,Baking Items,,No,320,,1 Kg,
-GR Compound White,Kirana & Baking,Baking Items,,No,190,,500g,
-GR Compund Dark,Kirana & Baking,Baking Items,,No,145,,500g,
-GR NDW Whip Cream,Dairy,Cream,,No,295,,2 Kg,
-Gulgul,Chocolates & Toffees,Toffee & Candy,,No,56,,,
-Gulgul Kaccha Aam,Chocolates & Toffees,Toffee & Candy,,No,30,,,
-Gulgul Lemon,Chocolates & Toffees,Toffee & Candy,,No,30,,,
-Gulgul Orange,Chocolates & Toffees,Toffee & Candy,,No,30,,,
-Guruji Badam,Cold Drinks & Juice,Sharbat & Syrup,,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542695/images_axdr8v.jpg
-Guruji Kery Pudia,Cold Drinks & Juice,Sharbat & Syrup,,Yes,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542715/images_spowcb.jpg
-Guruji Kesar,Cold Drinks & Juice,Sharbat & Syrup,,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542758/images_nffisj.jpg
-Guruji Khush Sharbat,Cold Drinks & Juice,Sharbat & Syrup,,No,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542794/images_gyzvrc.jpg
-Guruji Orange,Cold Drinks & Juice,Sharbat & Syrup,,No,135,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542833/images_nxvrkn.jpg
-Guruji Rose,Cold Drinks & Juice,Sharbat & Syrup,,No,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542840/images_ymzemh.jpg
-Guruji Thandai,Cold Drinks & Juice,Sharbat & Syrup,,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542847/images_bljbqy.jpg
-Gustora Spaghetti,Noodles & Pasta,Pasta & Seviyan,,No,179,,500g,
-Havmor,Ice-cream,Others,Havmor,,,,,
+Girnar Green Tea,Tea & Coffee,Tea,Girnar,No,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733049/girnar-green-tea.jpg
+Girnar Green Tea 50b,Tea & Coffee,Tea,Girnar,No,490,,125g,
+Goodrich Choco Chips,Kirana & Baking,Baking Items,Goodrich,No,400,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733053/goodrich-choco-chips.png
+Goodrich Choco Chips Dark,Kirana & Baking,Baking Items,Goodrich,No,400,,1 Kg,
+Goodrich Choco Chips White,Kirana & Baking,Baking Items,Goodrich,No,400,,1 Kg,
+Goodrich Choco Chips White,Kirana & Baking,Baking Items,Goodrich,No,320,,1 Kg,
+Goodrich Chocolate Primix,Kirana & Baking,Baking Items,Goodrich,No,70,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733078/goodrich-chocolate-primix-1.jpg
+Goodrich Compound White,Kirana & Baking,Baking Items,Goodrich,No,190,,500g,
+Goodrich Compund Dark,Kirana & Baking,Baking Items,Goodrich,No,145,,500g,
+Goodrich Delicia Whip Cream,Dairy,Cream,Goodrich,No,315,,2 Kg,
+Goodrich NDW Whip Cream,Dairy,Cream,Goodrich,No,295,,2 Kg,
+Goodrich Vanilla Primix,Kirana & Baking,Baking Items,Goodrich,No,50,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733087/goodrich-vanilla-primix.png
+Goodrich White Compound,Kirana & Baking,Baking Items,Goodrich,No,210,,500g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733090/goodrich-white-compound.png
+Guruji Badam,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542695/images_axdr8v.jpg
+Guruji Kery Pudia,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,Yes,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542715/images_spowcb.jpg
+Guruji Kesar,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542758/images_nffisj.jpg
+Guruji Khush Sharbat,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,No,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542794/images_gyzvrc.jpg
+Guruji Orange,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,No,135,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542833/images_nxvrkn.jpg
+Guruji Rose,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,No,145,,500ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542840/images_ymzemh.jpg
+Guruji Thandai,Cold Drinks & Juice,Sharbat & Syrup,GuruJi,Yes,399,,750ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542847/images_bljbqy.jpg
+Gustora Spaghetti,Noodles & Pasta,Pasta & Seviyan,Gustora,No,179,,500g,
 Havmor BB Wild Berries,Ice-cream,Family Pack,Havmor,No,60,,,
 Havmor Choco Block,Ice-cream,Family Pack,Havmor,No,99,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733128/havmor-choco-block-1.jpg
 Havmor Choco Vanilla Krunch,Ice-cream,Others,Havmor,No,60,,,
@@ -868,56 +662,46 @@ Havmor IC Cake Mud,Ice-cream,Ice-cream Cake,Havmor,,,,,https://res.cloudinary.co
 Havmor IC Cake Red Velvet,Ice-cream,Ice-cream Cake,Havmor,,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733138/havmor-ic-cake-red-velvet.png
 Hershey's Kisses,Chocolates & Toffees,Chocolates,Hershey's,No,65,,33.6g,
 Hersheys Exotic Dark,Chocolates & Toffees,Chocolates,Hershey's,No,60,,,
-Hitkary Orange Frenzy,,,,No,220,,750ml,
-Hyfun Margherita Pizza,Frozen,Frozen Snacks,,No,199,,215g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733148/hyfun-margherita-pizza.jpg
 Ice Cubes,,,,No,100,,,
 Jaggery Bites,Kirana & Baking,Dal & Rice,,No,110,,500g,
 Jaggery Powder,Kirana & Baking,Dal & Rice,,No,100,,500g,
 Jalani Jaljira,Cold Drinks & Juice,Sharbat & Syrup,,No,2,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733157/jalani-jaljira.jpg
-Jambo Bread,Biscuits & Cakes,Bread & Pav,,No,150,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733160/jambo-bread.jpg
-Jamun Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-Jelly Joy,Chocolates & Toffees,Toffee & Candy,,No,,,1 Kg,
 Jelly Mazza,Chocolates & Toffees,Toffee & Candy,,No,18,,,
 Jelly Mazza,Chocolates & Toffees,Toffee & Candy,,No,20,,,
 Jelly Mazza,Chocolates & Toffees,Toffee & Candy,,No,85,,,
 Jelly Mazza Orange,Chocolates & Toffees,Toffee & Candy,,No,70,,150g,
-Jf Bsail Seed,Kirana & Baking,Dry Fruits & Seeds,,No,160,,100g,
-Jf Chia Seed,Kirana & Baking,Dry Fruits & Seeds,,No,145,,100g,
-JF Dried Kiwi,Kirana & Baking,Dry Fruits & Seeds,,No,325,,250g,
-JF Mango,Cold Drinks & Juice,Juice,,No,395,,250g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733184/jf-mango.jpg
-JF Mixed Fruit,Cold Drinks & Juice,Juice,,No,395,,250g,
-JF Pineapple,Cold Drinks & Juice,Juice,,No,375,,250g,
-JF Prunes,Kirana & Baking,Dry Fruits & Seeds,,No,325,,227g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733193/jf-prunes.jpg
-Joee,,,,No,10,,,
 Kanha Kaju Katli,"Mithai & Gajak, Gifting","Mithai, Mithai Gifts",,No,235,,200g,
 Karachi's Fruit Biscuits,Biscuits & Cakes,Biscuits & Cookies,,No,150,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733202/karachi-s-fruit-biscuits-1.jpg
 Karachis Chai Cookies,Biscuits & Cakes,Biscuits & Cookies,,No,100,,200g,
-Kesar Mango Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733207/kesar-mango-pulp.jpg
+Kelori Bread,Biscuits & Cakes,Bread & Pav,Kelori,Yes,30,,,
+Kelori Bread ,Biscuits & Cakes,Bread & Pav,Kelori,Yes,40,,,
+Kelori Fruit Cake ,Biscuits & Cakes,Cake & Rolls,Kelori,Yes,45,,,
+Kelori Kulcha (4pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,40,,,
+Kelori Pav (6pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,25,,,
+Kelori Pizza Base (2pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,45,,,
+Kelori Sandwich Bread,Biscuits & Cakes,Bread & Pav,Kelori,Yes,60,,,
+Kelori Sweet Bread  ,Biscuits & Cakes,Bread & Pav,Kelori,Yes,20,,,
 Keya Hakka Noodles,Noodles & Pasta,Noodles,,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733211/keya-hakka-noodles-1.png
 Keya Hakka Noodles Masala,Masale,Pizza & Chinese Masala,,Yes,10,,,
-Keya Peri Peri,Masale,Pizza & Chinese Masala,,No,6,,4g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733213/keya-peri-peri.jpg
-Keya Peri Peri,Masale,Pizza & Chinese Masala,,No,10,,8g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733213/keya-peri-peri.jpg
 Keya Peri Peri Spice Mix,Masale,Pizza & Chinese Masala,,Yes,10,,,
-Kinder Joy Boy,Chocolates & Toffees,Chocolates,Kinder,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237564/download_dsqs1c.jpg
-Kinder Joy Creamy,Chocolates & Toffees,Chocolates,Kinder,No,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237601/download_iskgn7.jpg
-Kinder Joy Girls,Chocolates & Toffees,Chocolates,Kinder,No,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237573/download_dau7ey.jpg
+Kinder Joy,Chocolates & Toffees,Chocolates,Kinder,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237564/download_dsqs1c.jpg
+Kinder Joy Creamy,Chocolates & Toffees,Chocolates,Kinder,Yes,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237601/download_iskgn7.jpg
+Kinder Joy,Chocolates & Toffees,Chocolates,Kinder,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237573/download_dau7ey.jpg
 Kissan Mix Fruit Jam,Sauce & Pickle,Jam & Spreads,Kissan,No,25,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733215/kissan-mix-fruit-jam.jpg
 Kissan Tomato Sauce,Sauce & Pickle,Sauce & Ketchup,Kissan,No,130,,850g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733217/kissan-tomato-sauce.jpg
-Knorr Instant Soup Hot & Sour,Noodles & Pasta,Soup & Instant Mix,Knorr,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733220/knorr-instant-soup-hot-sour.png
-Knorr Instant Soup Mixed Veg,Noodles & Pasta,Soup & Instant Mix,Knorr,No,10,,,
-Knorr Instant Soup Tomato,Noodles & Pasta,Soup & Instant Mix,Knorr,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733226/knorr-instant-soup-tomato.jpg
-Knorr Manchow Veg Soup,Noodles & Pasta,Soup & Instant Mix,Knorr,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733229/knorr-manchow-veg-soup.jpg
-Kota Fresh,,,,No,,,,
-Kulcha,Biscuits & Cakes,Bread & Pav,,No,,,,
+Knorr Instant Soup Hot & Sour,Noodles & Pasta,Soup & Instant Mix,Knorr,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733220/knorr-instant-soup-hot-sour.png
+Knorr Instant Soup Mixed Veg,Noodles & Pasta,Soup & Instant Mix,Knorr,Yes,10,,,
+Knorr Instant Soup Tomato,Noodles & Pasta,Soup & Instant Mix,Knorr,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733226/knorr-instant-soup-tomato.jpg
+Knorr Instant Soup Manchow,Noodles & Pasta,Soup & Instant Mix,Knorr,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794733229/knorr-manchow-veg-soup.jpg
 Kurkure Masala Munch ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731209/kurkure-masala-munch.jpg
 Kurkure Masala Munch ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731209/kurkure-masala-munch.jpg
 Kurkure Masala Munch ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731209/kurkure-masala-munch.jpg
 Kurkure Masala Munch ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,48,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731209/kurkure-masala-munch.jpg
-Kurkure Solid Masti ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,10,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731212/kurkure-solid-masti.png
-Kurkure Solid Masti ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731212/kurkure-solid-masti.png
 Kurkure Puffcorn,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,10,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731214/kurkure-puffcorn.jpg
 Kurkure Puffcorn,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731214/kurkure-puffcorn.jpg
 Kurkure Puffcorn,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731214/kurkure-puffcorn.jpg
+Kurkure Solid Masti ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,10,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731212/kurkure-solid-masti.png
+Kurkure Solid Masti ,Namkeen & Chips,Kurkure & Puffs,Kurkure,Yes,20,, ,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731212/kurkure-solid-masti.png
 Lahori Aamras,Cold Drinks & Juice,Juice,Lahori,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543210/images_tl08bd.jpg
 Lahori Masala Cola,Cold Drinks & Juice,Cold Drinks,Lahori,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806571/images_wmrusu.jpg
 Lahori Minty Lemon,Cold Drinks & Juice,Cold Drinks,Lahori,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806578/images_ndmwig.jpg
@@ -925,60 +709,53 @@ Lahori Nimboo,Cold Drinks & Juice,Cold Drinks,Lahori,No,10,,,https://res.cloudin
 Lahori Shikanji,Cold Drinks & Juice,Cold Drinks,Lahori,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806594/images_esa3ey.jpg
 Lahori Zeera,Cold Drinks & Juice,Cold Drinks,Lahori,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806596/images_lvsvro.jpg
 Lahori Zeera,Cold Drinks & Juice,Cold Drinks,Lahori,No,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784806596/images_lvsvro.jpg
-LalaJi Bhujiya,Namkeen & Chips,Namkeen & Bhujia,,No,40,,180g,
-LalaJi Charki Papdi,Namkeen & Chips,Namkeen & Bhujia,,No,80,,250g,
-LalaJi Daal Moth,Namkeen & Chips,Peanuts & Nuts,,No,50,,200g,
-LalaJi Double Lung Sev,Namkeen & Chips,Namkeen & Bhujia,,No,80,,250g,
-LalaJi Falhari Metha 12x 50g,Namkeen & Chips,Vrat (Falahari),,No,10,,,
-LalaJi Falhari Tikha 5x12x 50g,Namkeen & Chips,Vrat (Falahari),,No,10,,,
-Lalaji Gathiya,Namkeen & Chips,Namkeen & Bhujia,,No,40,,200g,
-LalaJi Kadke Sev,Namkeen & Chips,Namkeen & Bhujia,,No,50,,200g,
-LalaJi Kadke Sev 5x12x 50g,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-LalaJi Kaju,Namkeen & Chips,Peanuts & Nuts,,No,100,,250g,
-LalaJi Lahsun Sev,Namkeen & Chips,Namkeen & Bhujia,,No,50,,200g,
-LalaJi Lahsun Sev 5x12x 50g,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-LalaJi Lung Sev,Namkeen & Chips,Namkeen & Bhujia,,No,50,,200g,
-LalaJi Lung Sev 5x12x 50g,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-LalaJi Mathari,Namkeen & Chips,Mathri & Khakhra,,No,100,,250g,
-LalaJi Methi Mathari,Namkeen & Chips,Mathri & Khakhra,,No,,,250g,
-Lalaji Papadi,Namkeen & Chips,Mathri & Khakhra,,No,120,,400g,
-LalaJi Papdi Mixture,Namkeen & Chips,Namkeen & Bhujia,,No,50,,200g,
-LalaJi Sev Boondi,Namkeen & Chips,Namkeen & Bhujia,,No,80,,250g,
-LalaJi Tasty,Namkeen & Chips,Namkeen & Bhujia,,No,50,,200g,
-LalaJi Zero Sev,Namkeen & Chips,Namkeen & Bhujia,,No,,,500g,
-Cornitos Nacho Crisps Jalapeno,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731217/cornitos-nacho-crisps-jalapeno.jpg
-Cornitos Nacho Crisps Tikka Masala,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731219/cornitos-nacho-crisps-tikka-masala-1.jpg
-Cornitos Nacho Crisps Tomato Mexicana,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731223/cornitos-nacho-crisps-tomato-mexicana.png
-Cornitos Nacho Crisps Peri Peri ,Namkeen & Chips,Kurkure & Puffs,Cornitos,Yes,35,,55g,
-Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
-,,,,,,,,
-Lay's Classic Salted,,,,,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
-Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
-Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,48,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
-Lay's Sizzlin' Hot,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731228/lay-s-sizzlin-hot.jpg
-Lay's Sizzlin' Hot,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731228/lay-s-sizzlin-hot.jpg
-Lay's Magic Masala,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731229/lay-s-magic-masala.jpg
-Lay's Magic Masala,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731229/lay-s-magic-masala.jpg
+LalaJi Kadke Sev,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Kadke Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Kadke Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,100,500g,
+LalaJi Laung Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Laung Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Laung Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,100,500g,
+LalaJi Papdi Mixture,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Papdi Mixture,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Papdi Mixture,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,100,500g,
+LalaJi Lahsun Sev,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Lahsun Sev,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Lahsun Sev,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,100,500g,
+LalaJi Sev Boondi,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Sev Boondi,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Sev Boondi,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,100,500g,
+LalaJi Khatta Metha,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Falhari Sabudana Metha,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,10, ,43g,
+LalaJi Falhari Sabudana Metha,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,50,40,200g,
+LalaJi Chat Sev ,Namkeen & Chips,Namkeen & Bhujia,Agrawal Foods ,Yes,120,120,500g,
 Lay's Chile Lemon ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731231/lay-s-chile-lemon.jpg
 Lay's Chile Lemon ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731231/lay-s-chile-lemon.jpg
-Lay's Hot'N'Sweet Chilli ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731233/lay-s-hot-n-sweet-chilli.jpg
-Lay's Hot'N'Sweet Chilli ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731233/lay-s-hot-n-sweet-chilli.jpg
+Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
+Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
+Lay's Classic Salted,Namkeen & Chips,Chips & Wafers,Lay's,Yes,48,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731226/lay-s-classic-salted.jpg
 Lay's Cream & Onion ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731235/lay-s-cream-onion.jpg
 Lay's Cream & Onion ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731235/lay-s-cream-onion.jpg
 Lay's Cream & Onion ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,48,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731235/lay-s-cream-onion.jpg
+Lay's Crispz Cream & Onion ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731241/lay-s-crispz-2.jpg
+Lay's Hot 'N' Sweet Chilli ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731233/lay-s-hot-n-sweet-chilli.jpg
+Lay's Hot 'N' Sweet Chilli ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731233/lay-s-hot-n-sweet-chilli.jpg
+Lay's Magic Masala,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731229/lay-s-magic-masala.jpg
+Lay's Magic Masala,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731229/lay-s-magic-masala.jpg
+Lay's Sizzlin' Hot,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731228/lay-s-sizzlin-hot.jpg
+Lay's Sizzlin' Hot,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731228/lay-s-sizzlin-hot.jpg
 Lay's Tomato Tango ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731238/lay-s-tomato-tango-1.jpg
 Lay's Tomato Tango ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,20,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731238/lay-s-tomato-tango-1.jpg
 Lay's Tomato Tango ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,48,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731238/lay-s-tomato-tango-1.jpg
-Lay's Crispz ,Namkeen & Chips,Chips & Wafers,Lay's,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731241/lay-s-crispz-2.jpg
-Levista Coffee 144u x 1.5g,Tea & Coffee,Coffee,,No,2,,,
-Lipton Green Tea Honey Lemon,Tea & Coffee,Tea,Lipton,No,190,,,
-Lipton Green Tea Honey Lemon,Tea & Coffee,Tea,Lipton,No,75,,,
-Lipton GT Clear & Light,Tea & Coffee,Tea,Lipton,No,170,,100g,
-LL Mayo,Sauce & Pickle,Mayo,,No,,,,
-Loose Buffalo Milk,Dairy,Milk & Ghee,,No,,,,
+Lipton Green Tea Honey Lemon,Tea & Coffee,Tea,Lipton,Yes,190,,,
+Lipton Green Tea Honey Lemon,Tea & Coffee,Tea,Lipton,Yes,75,,,
+Lipton Green Tea Clear & Light ,Tea & Coffee,Tea,Lipton,No,170,,100g,
 Lotte Caramilk,Chocolates & Toffees,Toffee & Candy,Lotte,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237922/images_fxxubf.jpg
 Lotte Chewits Mango,Chocolates & Toffees,Toffee & Candy,Lotte,Yes,5,,20.4g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237877/download_rotrkc.jpg
-Lotte Choco Pie,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
+Lotte Choco Pie Chocolate ,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
+Lotte Choco Pie Orange,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
+Lotte Choco Pie Pineapple,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
+Lotte Choco Pie Mango ,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
+Lotte Choco Pie Coconut,Biscuits & Cakes,Cake & Rolls,Lotte,Yes,10,,,
 Lotte Coconut Punch,Chocolates & Toffees,Toffee & Candy,Lotte,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237924/download_tzyvx6.jpg
 Lotte Coffy Bite,Chocolates & Toffees,Toffee & Candy,Lotte,Yes,5,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1781237970/download_hvtzkk.jpg
 Lotte Eclairs Choco,Chocolates & Toffees,Toffee & Candy,Lotte,Yes,50,,170g,
@@ -989,74 +766,45 @@ Lotte Pepero Original,Chocolates & Toffees,Chocolates,Lotte,Yes,20,,,https://res
 Lotus Biscoff,Biscuits & Cakes,Biscuits & Cookies,Lotus Biscoff,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731248/lotus-biscoff-1.jpg
 Lotus Biscoff,Biscuits & Cakes,Biscuits & Cookies,Lotus Biscoff,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199229/12_ay2h1e.avif
 Lotus Biscoff,Biscuits & Cakes,Biscuits & Cookies,Lotus Biscoff,Yes,110,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199229/12_ay2h1e.avif
-M Aloo Tikii,Frozen,Frozen Snacks,,No,,,1.5 Kg,
-M Chilli Garlic Nuggets,Frozen,Frozen Snacks,,No,,,1.5 Kg,
-M Fries 6mm,Frozen,Frozen Snacks,,No,,,2.5 Kg,
-M Fries 9mm,Frozen,Frozen Snacks,,No,,,,
-MA Assorted Candy,Chocolates & Toffees,Toffee & Candy,,No,10,,,
-MA Churan,Churan & Mukhwas,Hajmola & Churan,,No,10,,,
-MA Fruit Jelly,Chocolates & Toffees,Toffee & Candy,,No,20,,,
-MA Mukhwas,Churan & Mukhwas,Mukhwas & Supari,,No,10,,,
-MA Sugar Coated Soff,Churan & Mukhwas,Mukhwas & Supari,,No,10,,,
-Maaza,Cold Drinks & Juice,Juice,Maaza,Yes,10,,125ml,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543380/images_ykuopa.jpg
-Maggi Cuppa Noodles Chili Chow,Noodles & Pasta,Noodles,Maggi,Yes,50,,70g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731253/maggi-cuppa-noodles-chili-chow.jpg
-Maggi Hot &Sweet Tomato CS,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,77,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306182/images_yxt5xk.jpg
+Maggi Cuppa Noodles Chili Chow,Noodles & Pasta,Noodles,Maggi,Yes,50,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731253/maggi-cuppa-noodles-chili-chow.jpg
+Maggi Tomato Ketchup Hot & Sweet Tomato,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,77,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306182/images_yxt5xk.jpg
 Maggi Masala Magic,Masale,Pizza & Chinese Masala,Maggi,Yes,5,,6g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306916/images_umvzo5.jpg
-Maggi Masala Noodles,Noodles & Pasta,Noodles,Maggi,Yes,60,,280g,
-Maggi Masala Noodles,Noodles & Pasta,Noodles,Maggi,Yes,57,,,
-Maggi Pazzta Cheese Macaroni,Noodles & Pasta,Pasta & Seviyan,Maggi,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731260/maggi-pazzta-cheese-macaroni-1.png
+Maggi Masala Noodles,Noodles & Pasta,Noodles,Maggi,Yes,15,,,
+Maggi Masala Noodles,Noodles & Pasta,Noodles,Maggi,Yes,60,58,,
+Maggi Masala Noodles,Noodles & Pasta,Noodles,Maggi,Yes,90,83,,
 Maggi Pazzta Cheese Macaroni,Noodles & Pasta,Pasta & Seviyan,Maggi,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731260/maggi-pazzta-cheese-macaroni-1.png
+Maggi Pazzta Cheese Mushroom Penne,Noodles & Pasta,Pasta & Seviyan,Maggi,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731260/maggi-pazzta-cheese-macaroni-1.png
 Maggi Pazzta Cheesy Tomato Twist,Noodles & Pasta,Pasta & Seviyan,Maggi,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731266/maggi-pazzta-cheesy-tomato-twist-1.png
 Maggi Pazzta Masala Penne,Noodles & Pasta,Pasta & Seviyan,Maggi,Yes,35,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731270/maggi-pazzta-masala-penne.png
-Maggi Pichkoo,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,15,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306194/images_j66xny.jpg
+Maggi Tomato Ketchup Pichkoo,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,15,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306194/images_j66xny.jpg
 Maggi Spicy Cheesy,Noodles & Pasta,Noodles,Maggi,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731275/maggi-spicy-cheesy.png
 Maggi Spicy Garlic,Noodles & Pasta,Noodles,Maggi,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731280/maggi-spicy-garlic.png
 Maggi Spicy Pepper,Noodles & Pasta,Noodles,Maggi,Yes,100,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731284/maggi-spicy-pepper.png
 Maggi Tomato Kechup,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,170,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306196/images_kn7gwo.jpg
 Maggi Tomato Kechup,Sauce & Pickle,Sauce & Ketchup,Maggi,Yes,75,,190g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306196/images_kn7gwo.jpg
-Mahalaxmi,,,,No,100,,,
-Malas Blue Curacao,Cold Drinks & Juice,Sharbat & Syrup,,Yes,299,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542854/images_kbsrpl.jpg
-Malas Crush Black Current,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542861/images_iacyrs.jpg
-Malas Crush Bscotch,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542868/images_xwxqys.jpg
-Malas Crush Green Apple,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542881/download_sg3si1.jpg
-Malas Crush Lime,Cold Drinks & Juice,Sharbat & Syrup,,Yes,160,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542826/images_joksl9.jpg
-Malas Crush Mango,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542987/images_lxsgg2.jpg
-Malas Crush Orange,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542996/images_vocmge.jpg
-Malas Crush Pineapple,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543012/images_mxs7hr.jpg
-Malas Crush Strawberry,Cold Drinks & Juice,Sharbat & Syrup,,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543022/images_txanfa.jpg
-Malas Green Mint,Cold Drinks & Juice,Sharbat & Syrup,,Yes,299,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543033/images_utmxpy.jpg
-Malas Jam Mix,Cold Drinks & Juice,Sharbat & Syrup,,No,185,,1 Kg,
-Malas Jeera Shikanji,Cold Drinks & Juice,Sharbat & Syrup,,No,160,,,
-Malas Virgin Vanilla,Cold Drinks & Juice,Sharbat & Syrup,,No,195,,,
-Maniarr's Garlic Bread Khakhra,Namkeen & Chips,Mathri & Khakhra,,No,10,,,
-Maniarr's Green Chutney Khakhra,Namkeen & Chips,Mathri & Khakhra,,No,10,,,
-Maniarr's Jeera Khakhra,Namkeen & Chips,Mathri & Khakhra,,No,10,,,
-Maniarr's Masala Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,10,,,download%20163.jpg
-Maniarr's Methi Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,10,,,download%20164.jpg
-Maniarr's Methi Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,70,,200g,
-Maniarr's Methi Thepla Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,10,,,
-Maniarr's Peri Peri Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,10,,,
-Maniarr's Pizza Khakhra,Namkeen & Chips,Mathri & Khakhra,,Yes,10,,,
-Marson Vanilla Essences,Kirana & Baking,Baking Items,,No,40,,20ml,
-Marvadi Paan,Churan & Mukhwas,Mukhwas & Supari,,No,10,,,
-Masala Cuppa Noodles Masala,Masale,Pizza & Chinese Masala,,No,50,,70g,
-Matar,Frozen,Frozen Veg,,No,10,,,
-MB Gajak Biscut,Mithai & Gajak,Gajak & Chikki,,No,130,,200g,
-MB Gajak Roll,Mithai & Gajak,Gajak & Chikki,,No,140,,200g,
-MB Gajak Roll,Mithai & Gajak,Gajak & Chikki,,No,260,,400g,
-MB Gud Revdi,Mithai & Gajak,Gajak & Chikki,,No,130,,200g,
-MB Kaju Gajak,Mithai & Gajak,Gajak & Chikki,,No,170,,200g,
-MB Murena Gajak,Mithai & Gajak,Gajak & Chikki,,No,140,,200g,
-MB Murena Gajak,Mithai & Gajak,Gajak & Chikki,,No,260,,400g,
-MB Pista Peanut Chikki,Mithai & Gajak,Gajak & Chikki,,No,130,,200g,
-MB Pista Peanut Chikki,Mithai & Gajak,Gajak & Chikki,,No,240,,400g,
-MB Punjabi Chikki,Mithai & Gajak,Gajak & Chikki,,No,220,,400g,
-MB Til Barfi,Mithai & Gajak,Gajak & Chikki,,No,180,,250g,
-MB Til Barfi,Mithai & Gajak,Gajak & Chikki,,No,340,,500g,
-MB Til Laddu,Mithai & Gajak,Gajak & Chikki,,No,240,,500g,
-MB Tilpatti,Mithai & Gajak,Gajak & Chikki,,No,300,,500g,
-MB Tilpatti Gud,Mithai & Gajak,Gajak & Chikki,,No,340,,500g,
-MB Tilpatti Pista Elaichi,Mithai & Gajak,Gajak & Chikki,,No,360,,500g,
+Malas Blue Curacao,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,299,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542854/images_kbsrpl.jpg
+Malas Crush Black Current,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542861/images_iacyrs.jpg
+Malas Crush Bscotch,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542868/images_xwxqys.jpg
+Malas Crush Green Apple,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542881/download_sg3si1.jpg
+Malas Crush Lime,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,160,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542826/images_joksl9.jpg
+Malas Crush Mango,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542987/images_lxsgg2.jpg
+Malas Crush Orange,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784542996/images_vocmge.jpg
+Malas Crush Pineapple,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543012/images_mxs7hr.jpg
+Malas Crush Strawberry,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,180,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543022/images_txanfa.jpg
+Malas Green Mint,Cold Drinks & Juice,Sharbat & Syrup,Malas,Yes,299,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543033/images_utmxpy.jpg
+Manbhavan Pista Elaichi Tilpatti,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,380,200,500 gm,
+Manbhavan Gajak Biscuit,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,260,140,400 gm,
+Manbhavan Gajak Roll,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,150,80,200 gm,
+Manbhavan Dry Fruit Roll,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,310,165,400 gm,
+Manbhavan Murena Gajak,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,160,85,200 gm,
+Manbhavan Murena Gajak,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,300,160,400 gm,
+Manbhavan Til Barfi,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,190,105,250 gm,
+Manbhavan Til Barfi,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,360,190,500 gm,
+Manbhavan Til Chikki,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,180,,250 gm,
+Manbhavan Gud Revdi,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,140,,250 gm,
+Manbhavan Til Laddu,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,250,,400 gm,
+Manbhavan Pista Peanut Chikki,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,140,,200 gm,
+Manbhavan Pista Peanut Chikki,Mithai & Gajak,Gajak & Chikki,Manbhavan,Yes,260,,400 gm,
 McCain Aloo Tikki,Frozen,Frozen Snacks,McCain,Yes,133,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392901/images_g3d7hc.jpg
 McCain Cheese Pizza Fingers,Frozen,Frozen Snacks,McCain,Yes,210,,250g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784392938/images_wh34e7.jpg
 McCain Cheese Shots,Frozen,Frozen Snacks,McCain,No,150,,250g,
@@ -1117,9 +865,6 @@ McVities Marie,Biscuits & Cakes,Biscuits & Cookies,McVities,Yes,40,,,https://res
 McVities Orange Cream,Biscuits & Cakes,Cream Biscuits,McVities,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784393405/images_oubdgx.jpg
 McVities Orange Cream,Biscuits & Cakes,Cream Biscuits,McVities,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784393405/images_oubdgx.jpg
 McVities Vanilla Cream,Biscuits & Cakes,Cream Biscuits,McVities,No,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784393442/images_kwhwoz.jpg
-MD Chocolate,Cold Drinks & Juice,Lassi & Shakes,,No,30,,180ml,
-MD Cold Coffee,Cold Drinks & Juice,Lassi & Shakes,,No,30,,180ml,
-MD Kesar Elaichi,Cold Drinks & Juice,Lassi & Shakes,,No,30,,180ml,
 MDH Amchur Powder,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731308/mdh-amchur-powder.png
 MDH Chana Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731310/mdh-chana-masala-1.jpg
 MDH Chunky Chat Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731311/mdh-chunky-chat-masala.jpg
@@ -1132,6 +877,8 @@ MDH Sambhar Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/d
 MDH Shahi Paneer Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731327/mdh-shahi-paneer-masala-1.jpg
 MDH T-Pluse Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731329/mdh-t-pluse-masala.jpg
 MDH Veg Briyani Masala,Masale,Ghar ke Masale,MDH,Yes,,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731330/mdh-veg-briyani-masala.jpg
+Mentos Orange Flavour,Chocolates & Toffees,Toffee & Candy,Mentos,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732356/cd-mentos-orange-flavour.webp
+Mentos Rainbow,Chocolates & Toffees,Toffee & Candy,Mentos,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794732359/cd-mentos-rainbow.jpg
 MF Apple 24x 200 ml,Cold Drinks & Juice,Juice,,No,10,,,
 MF Mango 12x1 Ltr,Cold Drinks & Juice,Juice,,No,120,,,
 MF Mango 6x2 Ltr,Cold Drinks & Juice,Juice,,No,98,,,
@@ -1218,9 +965,9 @@ Nutralite Cheesy Delight,Dairy,Paneer & Cheese,,No,250,,1 Kg,
 Nutrifruits Party Mix,Namkeen & Chips,Peanuts & Nuts,,No,390,,250g,
 Nutrifruits Roasted Cashew,Namkeen & Chips,Peanuts & Nuts,,No,475,,250g,
 Nutrlite Tandoori,Sauce & Pickle,Mayo,,No,285,,1 Kg,
-O Yes Pudina,Namkeen & Chips,Kurkure & Puffs,Oyes,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731344/o-yes-pudina.jpg
 O Yes Cocktail,Namkeen & Chips,Kurkure & Puffs,Oyes,Yes,10,,,
 O Yes Khatta Meetha,Namkeen & Chips,Kurkure & Puffs,Oyes,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731350/o-yes-khatta-meetha-3.jpg
+O Yes Pudina,Namkeen & Chips,Kurkure & Puffs,Oyes,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731344/o-yes-pudina.jpg
 O Yes Tamato,Namkeen & Chips,Kurkure & Puffs,Oyes,Yes,10,,,
 Olive Pomace Oil,Kirana & Baking,Dal & Rice,,No,,,1L,
 Orbit Mixed Fruit,Churan & Mukhwas,Mukhwas & Supari,Orbit,No,10,,,
@@ -1274,7 +1021,6 @@ Paan Smith Punjabi Mukhwas,Churan & Mukhwas,Mukhwas & Supari,,No,195,,,
 Paan Smith Shahi Mukhwas,Churan & Mukhwas,Mukhwas & Supari,,No,225,,220g,
 Panchola Imli,Churan & Mukhwas,Imli & Chatpate,,No,50,,,
 Paneer Tikka,Frozen,Frozen Snacks,,No,,,,
-Papaya Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
 Pape Toast,Biscuits & Cakes,Rusk & Toast,,Yes,90,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731357/pape-toast.jpg
 Pape Toast (Kaju),Biscuits & Cakes,Rusk & Toast,,Yes,120,,400g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731359/pape-toast-kaju.jpg
 Pape Toast (Sugar Free),Biscuits & Cakes,Rusk & Toast,,Yes,120,,400g,
@@ -1304,6 +1050,7 @@ Paras Red Chilli Flakes,Masale,Pizza & Chinese Masala,,No,,,1 Kg,
 Paras Red Chilli Flakes 150x0.80gm,Masale,Pizza & Chinese Masala,,No,,,,
 Parcel,,,,No,,,,
 Parle 20-20,Biscuits & Cakes,Biscuits & Cookies,Parle,No,5,,,
+Parle Appy Fizz,Cold Drinks & Juice,Cold Drinks,Parle Agro,Yes,10,,,
 Parle Bourbon,Biscuits & Cakes,Cream Biscuits,Parle,No,10,,,
 Parle Frooti Mango,Cold Drinks & Juice,Juice,Frooti,No,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543493/images_xygymq.png
 Parle Hide & Seek,Biscuits & Cakes,Biscuits & Cookies,Parle,Yes,10,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199475/41dX6zD8xfL_oxtqew.jpg
@@ -1337,8 +1084,6 @@ PF JJ Cola Bottles,Chocolates & Toffees,Toffee & Candy,,No,10,,20g,
 PF JJ Fruity Bears,Chocolates & Toffees,Toffee & Candy,,No,10,,20g,
 PF JJ Orange Bears,Chocolates & Toffees,Toffee & Candy,,No,10,,20g,
 PF Mentos Sugar Free,Churan & Mukhwas,Mukhwas & Supari,Mentos,No,10,,3.6g,
-Pineapple pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
-Pink Guava Pulp,Cold Drinks & Juice,Fruit Pulp,,No,,,,
 Pizza Base,Biscuits & Cakes,Bread & Pav,,No,50,,,
 PizzaTopping CreamyTomato,,,,No,,,280g,
 Polo,Chocolates & Toffees,Toffee & Candy,Polo,No,10,,,
@@ -1367,19 +1112,18 @@ Pran Pudding J,Chocolates & Toffees,Toffee & Candy,Pran,No,5,,350g,
 Pran Wafer Roll Chocolate,Biscuits & Cakes,Cake & Rolls,Pran,No,5,,10.5g,
 Pran Wafer Roll Milk,Biscuits & Cakes,Cake & Rolls,Pran,No,5,,10.5g,
 Pran Wafer Roll Vanilla,Biscuits & Cakes,Cake & Rolls,Pran,No,5,,10.5g,
-Pulp Sitafal,Cold Drinks & Juice,Fruit Pulp,,No,,,1 Kg,
 Pulse Golmol Imli,Chocolates & Toffees,Toffee & Candy,Pulse,No,60,,175g,
 Pulse Imli Candy,Chocolates & Toffees,Toffee & Candy,Pulse,No,1,,,
 QW Aalu Wafers,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,10,,35g,
 QW Aalu Wafers,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,20,,70g,
 QW Aalu Wafers,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,50,,200g,
+QW Aalu Wafers Chilli ,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,20,,70g,
+QW Aalu Wafers Chilli ,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,60,,200g,
 QW Aata Sticks,Namkeen & Chips,Mathri & Khakhra,,No,50,,,
 QW Amratsari Mathri,Namkeen & Chips,Mathri & Khakhra,,No,100,,200g,
 QW Anaardana Goli,Churan & Mukhwas,Hajmola & Churan,Quality Wala,No,10,,,
 QW Anardana,Churan & Mukhwas,Imli & Chatpate,,No,20,,,
 QW BC Aata Desi Cookies,Biscuits & Cakes,Biscuits & Cookies,,No,130,,250g,
-QW Aalu Wafers Chilli ,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,20,,70g,
-QW Aalu Wafers Chilli ,Namkeen & Chips,Chips & Wafers,Quality Wala,Yes,60,,200g,
 QW Bhakarwadi,Namkeen & Chips,Mathri & Khakhra,,No,120,,,
 QW Cholate Soff,Churan & Mukhwas,Mukhwas & Supari,,No,10,,,
 QW Coin Khakkhra Achari,Namkeen & Chips,Mathri & Khakhra,,No,95,,,
@@ -1391,6 +1135,9 @@ QW Coin Khakkhra Schezwan,Namkeen & Chips,Mathri & Khakhra,,No,95,,,
 QW Cookies Mixed Nuts,Biscuits & Cakes,Biscuits & Cookies,,No,160,,,
 QW Falhari Meetha,Namkeen & Chips,Vrat (Falahari),,No,60,,200g,
 QW Falhari Tikha,Namkeen & Chips,Vrat (Falahari),,No,80,,200g,
+QW Fresh Pav (12pcs),Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,70,,,
+QW Fresh Pizza Base (2pcs),Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,,,,
+QW Fresh Sandwich Bread ,Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,60,,,
 QW Gems,Chocolates & Toffees,Toffee & Candy,,No,10,,,
 QW Hing Chana,Namkeen & Chips,Namkeen & Bhujia,,No,100,,250g,
 QW Imli,Churan & Mukhwas,Imli & Chatpate,,No,40,,,
@@ -1480,7 +1227,6 @@ SPT Green Peas (Matar) Loose,Frozen,Frozen Veg,,No,,,,
 SPT Peas,Frozen,Frozen Veg,,No,,,5 Kg,
 SPT Peas kg,Frozen,Frozen Veg,,No,,,,
 SPT Sweet Corn,Frozen,Frozen Veg,,No,240,,1 Kg,
-Strawberry Whole,Frozen,Frozen Veg,,No,,,,
 Suffa Cream Roll Butter Scotch,Biscuits & Cakes,Cake & Rolls,,Yes,28,,45g,
 Suffa Cream Roll Chocolate,Biscuits & Cakes,Cake & Rolls,,Yes,28,,45g,
 Suffa Cream Roll Mango,Biscuits & Cakes,Cake & Rolls,,Yes,28,,45g,
@@ -1491,23 +1237,6 @@ Suffa Jeera Khari,Biscuits & Cakes,Rusk & Toast,,Yes,75,,200g,
 Suffa Mini Toast (Rusk),Biscuits & Cakes,Rusk & Toast,,Yes,120,,400g,
 Suffa Mini Toast (Rusk),Biscuits & Cakes,Rusk & Toast,,Yes,230,,800g,
 Suffa Special Khari,Biscuits & Cakes,Rusk & Toast,,Yes,75,,200g,
-Sugam Sweet Corn,Frozen,Frozen Veg,,No,120,,1 Kg,
-Suji Rusk,Biscuits & Cakes,Rusk & Toast,,Yes,75,,400g,
-Sundrop Classic Masala Oats,Noodles & Pasta,Oats & Muesli,,No,15,,,
-Sundrop Classic Masala Oats,Noodles & Pasta,Oats & Muesli,,No,195,,500g,
-Sundrop Cruncheez,Namkeen & Chips,Namkeen & Bhujia,,No,5,,,
-Sundrop Duo Coconut,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-Sundrop Duo Cruncheez,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-Sundrop Duo Cruncheez,Namkeen & Chips,Namkeen & Bhujia,,No,5,,,
-Sundrop Duo Moments,Namkeen & Chips,Namkeen & Bhujia,,No,100,,,
-Sundrop Duo Peanut,Namkeen & Chips,Namkeen & Bhujia,,No,10,,,
-Sundrop Heart Oats,Noodles & Pasta,Oats & Muesli,,No,42,,200g,
-Sundrop Oats,Noodles & Pasta,Oats & Muesli,,No,105,,500g,
-Sundrop Red Sauce Pasta,Noodles & Pasta,Pasta & Seviyan,,No,30,,,
-Sundrop Sweet Corn Chaat Masala,Namkeen & Chips,Mathri & Khakhra,,No,35,,,
-Sundrop Sweet Corn Peri Peri,Namkeen & Chips,Mathri & Khakhra,,No,35,,,
-Sundrop Veggi Masala Oats,Noodles & Pasta,Oats & Muesli,,No,15,,,
-Sundrop Veggie Masala Oats,Noodles & Pasta,Oats & Muesli,,No,17,,,
 Sunfeast Caker Swiss Roll,Biscuits & Cakes,Cake & Rolls,Sunfeast,No,10,,,
 Sunfeast Caker Trinity,Biscuits & Cakes,Cake & Rolls,Sunfeast,No,10,,,
 Sunfeast DF Sandwich Cream Choco,Biscuits & Cakes,Cream Biscuits,Sunfeast,No,35,,,
@@ -1519,18 +1248,15 @@ Sunfeast Moms Magic Cashew Almond,Biscuits & Cakes,Biscuits & Cookies,Sunfeast,N
 Sunrise Coffee,Tea & Coffee,Coffee,,No,,,200g,
 T-3 Heart,Chocolates & Toffees,Chocolate Gifts,,Yes,100,,,
 T-5 Heart,Chocolates & Toffees,Chocolate Gifts,,Yes,180,,,
-Taali Hing Masala Peanut,Namkeen & Chips,Peanuts & Nuts,,No,80,,,
-Taali Korean Peanut,Namkeen & Chips,Peanuts & Nuts,,No,80,,,
-Taali Masala Peanut,Namkeen & Chips,Peanuts & Nuts,,No,80,,,
-Taali Pudina Masala Peanut,Namkeen & Chips,Peanuts & Nuts,,No,80,,,
-Tabasco,Sauce & Pickle,Sauce & Ketchup,,No,,,60ml,
-Talai Nimbu Pudina Peanut,Namkeen & Chips,Peanuts & Nuts,,No,80,,,
 Talod Khaman Mix,Noodles & Pasta,Soup & Instant Mix,,No,135,,500g,
 Tang Mango,Cold Drinks & Juice,Sharbat & Syrup,Tang,No,170,,,
 Tang Mango,Cold Drinks & Juice,Sharbat & Syrup,Tang,No,280,,,
 Tang Orange,Cold Drinks & Juice,Sharbat & Syrup,Tang,No,280,,,
 Thumps Up,Cold Drinks & Juice,Cold Drinks,Thums Up,No,40,,300ml,
-Tictac,Chocolates & Toffees,Toffee & Candy,Tic Tac,No,10,,,
+Tic tac Orange,Chocolates & Toffees,Toffee & Candy,Ferror,No,10, ,7.7g,
+Tic tac Mint,Chocolates & Toffees,Toffee & Candy,Ferror,No,10, ,7.7g,
+Tic tac Orange,Chocolates & Toffees,Toffee & Candy,Ferror,No,10, ,7.7g,
+Tic tac Orange,Chocolates & Toffees,Toffee & Candy,Ferror,No,10, ,7.7g,
 Tingle Butter Scotch Ice Cream Mix,Noodles & Pasta,Soup & Instant Mix,,No,50,,,
 Tingle Chocolate Ice Cream Mix,Noodles & Pasta,Soup & Instant Mix,,No,50,,,
 Tingle Vanilla Ice Cream Mix,Noodles & Pasta,Soup & Instant Mix,,No,50,,,
@@ -1538,8 +1264,8 @@ Tops Drinking Chocolate,Cold Drinks & Juice,Sharbat & Syrup,Tops,No,85,,100g,
 Tops Tomato Ketchup,Sauce & Pickle,Sauce & Ketchup,Tops,Yes,10,,,
 Tops Tomato Ketchup,Sauce & Pickle,Sauce & Ketchup,Tops,Yes,50,,,
 Tops Tomato Ketchup,Sauce & Pickle,Sauce & Ketchup,Tops,Yes,131,,850g,
-Unibic Butter Cookies,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,
 Unibic Butter,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,
+Unibic Butter Cookies,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,
 Unibic Choco Chips,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199661/images_cx8tyv.jpg
 Unibic Coconut,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784199665/images_adp1ko.jpg
 Unibic Fruit N Nut,Biscuits & Cakes,Biscuits & Cookies,Unibic,Yes,30,,,
@@ -1553,8 +1279,6 @@ Veeba Chilli Vinegar,Sauce & Pickle,Sauce & Ketchup,Veeba,No,50,,175ml,
 Veeba Choco Syrup,Cold Drinks & Juice,Sharbat & Syrup,Veeba,No,100,,230g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784543043/images_sx9mrl.jpg
 Veeba Chowmein Instant Noodles,Noodles & Pasta,Noodles,Veeba,No,69,,,
 Veeba Eggless Mayo,Sauce & Pickle,Mayo,Veeba,Yes,49,,100g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784307205/images_te97pc.jpg
-Veeba Eggless Mayo,Sauce & Pickle,Mayo,Veeba,Yes,99,,250g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784307205/images_te97pc.jpg
-Veeba Eggless Mayo,Sauce & Pickle,Mayo,Veeba,Yes,289,,1 Kg,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784307205/images_te97pc.jpg
 Veeba Garlic Chilli Chutney,Sauce & Pickle,Sauce & Ketchup,Veeba,Yes,99,,250g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306253/images_hc2gib.jpg
 Veeba Green Chilli Sauce,Sauce & Pickle,Sauce & Ketchup,Veeba,Yes,60,,200g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306255/images_eno2bw.jpg
 Veeba Green Chilli Sauce,Sauce & Pickle,Sauce & Ketchup,Veeba,Yes,25,,90g,https://res.cloudinary.com/dtxmwywkl/image/upload/v1784306255/images_eno2bw.jpg
@@ -1599,14 +1323,3 @@ WeikField Falooda Strawberry,Kirana & Baking,Baking Items,Weikfield,Yes,90,,200g
 WeikField Instant Pasta Cheezy,Kirana & Baking,Baking Items,Weikfield,Yes,40,,64g,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731423/weikfield-instant-pasta-cheezy.jpg
 WeikField Jelly,Kirana & Baking,Baking Items,Weikfield,No,55,,90g,
 Wow Apple Cider Vinegar,Sauce & Pickle,Sauce & Ketchup,,Yes,399,,400ml,https://res.cloudinary.com/dtxmwywkl/image/upload/q_auto/f_auto/v1794731427/wow-apple-cider-vinegar-1.jpg
-Kelori Sweet Bread  ,Biscuits & Cakes,Bread & Pav,Kelori,Yes,20,,,
-Kelori Bread,Biscuits & Cakes,Bread & Pav,Kelori,Yes,30,,,
-Kelori Bread ,Biscuits & Cakes,Bread & Pav,Kelori,Yes,40,,,
-Kelori Sandwich Bread,Biscuits & Cakes,Bread & Pav,Kelori,Yes,60,,,
-Kelori Pav (6pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,25,,,
-Kelori Kulcha (4pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,40,,,
-Kelori Fruit Cake ,Biscuits & Cakes,Cake & Rolls,Kelori,Yes,45,,,
-Kelori Pizza Base (2pcs),Biscuits & Cakes,Bread & Pav,Kelori,Yes,45,,,
-QW Fresh Sandwich Bread ,Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,60,,,
-QW Fresh Pav (12pcs),Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,70,,,
-QW Fresh Pizza Base (2pcs),Biscuits & Cakes,Bread & Pav,Quality Wala,Yes,,,,
