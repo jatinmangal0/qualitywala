@@ -29,9 +29,7 @@ const SHOP = {
   wa: '919261134567',
   maps: 'https://maps.app.goo.gl/Gr9o5ivbYhJ6XiDk7',
   insta: 'https://instagram.com/qualitywala.aklera',
-  minOrder: 150,
-  freeDelivery: 500,
-  deliveryFee: 35,
+  minOrder: 500,
   pin: '326033',
 };
 // Same aisle list as the shop app (English name, Hindi name).
@@ -105,7 +103,7 @@ function sheetRows(text) {
     col([x => x.includes('product')], 0), col([x => x.includes('categor')], 1), col([x => x.includes('filter')], 2),
     col([x => x === 'brands' || x === 'brand'], 3), col([x => x.includes('stock')], 4),
     col([x => x === 'price' || x === 'mrp' || x === 'price (₹)'], 5), col([x => x.includes('weight') || x.includes('size')], 6),
-    col([x => x.includes('image') || x.includes('photo')], 7), col([x => x.includes('brand name')], 8), col([x => x.includes('offer')], -1),
+    col([x => x.includes('image') || x.includes('photo')], 7), col([x => x.includes('brand name')], -1), col([x => x.includes('offer')], -1),
   ];
   return all.slice(1).map(r => at.map(i => i >= 0 ? (r[i] || '') : ''));
 }
@@ -119,7 +117,8 @@ function build(text) {
     if (!name || !cats.length) continue;
     if (/^basket\b/i.test(name) || cats.includes('Baskets')) continue;   // gift-basket packing rows
     const filters = split(c[2]);
-    const brand = c[3] || c[8] || '';
+    const okB = x => x && x.length <= 40 && !/https?:|\/\/|\.(jpe?g|png|webp|gif)\b|cloudinary/i.test(x);   // never treat a link as a brand
+    const brand = okB(c[3]) ? c[3] : okB(c[8]) ? c[8] : '';
     const inStock = /^(yes|y|true)$/i.test(c[4] || '');
     const mrp = money(c[5]), offer = money(c[9]);
     const price = offer > 0 && (!mrp || offer < mrp) ? offer : mrp;   // offer price wins when it is lower
@@ -320,7 +319,7 @@ function describe(p, v) {
   const packs = p.priced.length > 1 ? ` Available in ${p.priced.length} packs: ${p.priced.map(x => x.size ? `${x.size} at ${rupees(x.price)}` : rupees(x.price)).join(', ')}.` : '';
   const one = v ? ` This pack: ${[v.size, v.price ? rupees(v.price) + (v.mrp ? ` (MRP ${rupees(v.mrp)})` : '') : ''].filter(Boolean).join(', ')}.` : '';
   return `${p.name}${p.brand && !p.name.toLowerCase().startsWith(p.brand.toLowerCase()) ? ` by ${p.brand}` : ''} – ${kind}${p.brand ? ` from ${p.brand}` : ''}, in the ${p.aisle}${hi} section at Quality Wala, a grocery and snacks shop in ${SHOP.town}, ${SHOP.district} (${SHOP.state}).${one}${packs} `
-    + `Order on qualitywala.co.in or WhatsApp for home delivery in ${SHOP.town} within 0–2 days (free on orders of ${rupees(SHOP.freeDelivery)}+), or pick up from the shop. Pay by cash or UPI.`;
+    + `Order on qualitywala.co.in or WhatsApp for home delivery in ${SHOP.town} within 0–2 days (free home delivery), or pick up from the shop. Pay by UPI once the shop confirms your order.`;
 }
 
 // ── 4. PRODUCT PAGE ────────────────────────────────────
@@ -370,8 +369,8 @@ ${crumbsHTML(crumbs)}
       <a class="btn wa" id="wa" href="https://wa.me/${SHOP.wa}?text=${encodeURIComponent(waText(first))}" target="_blank" rel="noopener">${ICON.wa} Order on WhatsApp</a>
     </div>
     <div class="info">
-      <span><b>Home delivery in Aklera</b> · Shop pickup · Cash or UPI</span>
-      <span>Minimum order ${rupees(SHOP.minOrder)}. Free delivery on orders of ${rupees(SHOP.freeDelivery)}+, else ${rupees(SHOP.deliveryFee)}. <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
+      <span><b>Free home delivery in Aklera</b> · Shop pickup · Pay by UPI</span>
+      <span>Minimum order ${rupees(SHOP.minOrder)}. Pay by UPI after the shop confirms your order. <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
       <span><a href="${SHOP.maps}" target="_blank" rel="noopener">${SHOP.street}, ${SHOP.town}</a> · <a href="tel:${SHOP.phone}">${SHOP.phoneShow}</a></span>
     </div>
     <p class="about">${esc(describe(p))} <a href="${aisleUrl.replace(SITE, '')}">More ${esc(p.aisle)} →</a></p>
@@ -511,7 +510,7 @@ ${items.join('\n')}
 // ── DELIVERY & RETURNS PAGE (linked from Merchant Center) ──
 function policyPage() {
   const url = `${SITE}/delivery-and-returns/`;
-  return head({ title: 'Delivery & Returns | Quality Wala, Aklera', desc: `Home delivery in Aklera in 0–2 days. Free on orders of ${rupees(SHOP.freeDelivery)}+, ${rupees(SHOP.deliveryFee)} below. Damaged, expired or wrong items are replaced or refunded.`, url, jsonld: [crumbsLD([['Home', SITE + '/'], ['Delivery & returns', url]])] }) + `
+  return head({ title: 'Delivery & Returns | Quality Wala, Aklera', desc: `Free home delivery in Aklera in 0–2 days on orders of ${rupees(SHOP.minOrder)}+. Damaged, expired or wrong items are replaced or refunded.`, url, jsonld: [crumbsLD([['Home', SITE + '/'], ['Delivery & returns', url]])] }) + `
 ${crumbsHTML([['Home', SITE + '/'], ['Delivery & returns', url]])}
 <h1>Delivery &amp; returns</h1>
 <p class="sub">Quality Wala, ${SHOP.street}, ${SHOP.town} · Last updated ${new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
@@ -520,9 +519,9 @@ ${crumbsHTML([['Home', SITE + '/'], ['Delivery & returns', url]])}
   <span>• We deliver to homes in ${SHOP.town} (PIN ${SHOP.pin}).</span>
   <span>• Orders are delivered within 0–2 days, usually the same day.</span>
   <span>• Minimum order: ${rupees(SHOP.minOrder)}.</span>
-  <span>• Delivery is <b>free</b> on orders of ${rupees(SHOP.freeDelivery)} or more. Orders below ${rupees(SHOP.freeDelivery)} have a ${rupees(SHOP.deliveryFee)} delivery charge.</span>
+  <span>• Home delivery is <b>free</b>.</span>
   <span>• Pickup from the shop is always free.</span>
-  <span>• Pay by cash or UPI on delivery or pickup. The shop confirms stock and the final bill on WhatsApp before delivery.</span>
+  <span>• Place your order first — no payment needed yet. The shop confirms stock and the final bill on WhatsApp, then you pay by UPI and send the payment screenshot.</span>
 </div>
 <div class="info" style="font-size:14.5px;color:#334139;gap:8px;margin-top:14px">
   <b style="font-size:16px">Returns &amp; replacements</b>

@@ -11,8 +11,8 @@
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://qualitywala.co.in/">
 <meta property="og:url" content="https://qualitywala.co.in/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GroceryStore", "name": "Quality Wala", "alternateName": "क्वालिटी वाला", "slogan": "Where Variety Meets Quality", "url": "https://qualitywala.co.in/", "logo": "https://qualitywala.co.in/icon-512.png", "image": "https://qualitywala.co.in/icon-512.png", "telephone": "+919261134567", "priceRange": "₹", "currenciesAccepted": "INR", "paymentAccepted": "Cash, UPI", "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 6, Agrawal Dharamshala, Ridhi Sidhi Nagar", "addressLocality": "Aklera", "addressRegion": "Rajasthan", "postalCode": "326033", "addressCountry": "IN"}, "hasMap": "https://maps.app.goo.gl/Gr9o5ivbYhJ6XiDk7", "areaServed": "Aklera", "sameAs": ["https://instagram.com/qualitywala.aklera"]}</script>
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "GroceryStore", "name": "Quality Wala", "alternateName": "क्वालिटी वाला", "slogan": "Where Variety Meets Quality", "url": "https://qualitywala.co.in/", "logo": "https://qualitywala.co.in/icon-512.png", "image": "https://qualitywala.co.in/icon-512.png", "telephone": "+919261134567", "priceRange": "₹", "currenciesAccepted": "INR", "paymentAccepted": "UPI", "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 6, Agrawal Dharamshala, Ridhi Sidhi Nagar", "addressLocality": "Aklera", "addressRegion": "Rajasthan", "postalCode": "326033", "addressCountry": "IN"}, "hasMap": "https://maps.app.goo.gl/Gr9o5ivbYhJ6XiDk7", "areaServed": "Aklera", "sameAs": ["https://instagram.com/qualitywala.aklera"]}</script>
+<meta property="og:type" content="website">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -175,6 +175,24 @@ html.nav-back .view.active{animation-name:viewBack}
 .pimg .ph span{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#b3c0b8}
 .tag{position:absolute;left:8px;top:8px;font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:7px;letter-spacing:.2px}
 .tag.out{background:var(--red-soft);color:var(--red)}
+footer .seo-links{display:flex;flex-direction:column;gap:2px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.7}
+footer .seo-links .sl-h{color:#fff;font-weight:800;margin-top:6px}
+footer .seo-links a{font-weight:600;color:#d7ebdf}
+.payflow{margin:0;padding:0;list-style:none;counter-reset:pf;display:flex;flex-direction:column;gap:9px}
+.payflow li{counter-increment:pf;display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted);line-height:1.4}
+.payflow li::before{content:counter(pf);flex:none;width:22px;height:22px;border-radius:50%;background:var(--mint);color:var(--brand);font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.payflow b{color:var(--ink)}
+.off{position:absolute;left:8px;top:8px;z-index:2;display:flex;align-items:center;gap:5px;padding:4px 8px 4px 7px;border-radius:4px 10px 10px 4px;background:linear-gradient(135deg,#e5a92b,var(--gold));color:#fff;font-size:11px;font-weight:900;letter-spacing:.3px;box-shadow:0 2px 6px rgba(201,138,18,.35);animation:offIn .5s var(--ease) both}
+.off::before{content:"";width:5px;height:5px;border-radius:50%;background:#fff;opacity:.9;flex:none}
+.off small{font-size:9.5px;font-weight:800;opacity:.95}
+@keyframes offIn{from{opacity:0;transform:translateX(-8px) rotate(-6deg)}to{opacity:1;transform:none}}
+.pcard .off ~ .tag.out{top:auto;bottom:8px}
+.price .was{margin-left:5px;font-size:12px;font-weight:600;color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold);letter-spacing:0}
+.c-meta s{text-decoration-color:var(--gold)}
+.saved{display:flex;justify-content:space-between;align-items:center;margin:-2px 0 10px;padding:9px 12px;border-radius:10px;background:var(--gold-soft);border:1px dashed #e3bf6e;color:#7a5200;font-size:13px;font-weight:800}
+.saved b{color:var(--brand-2);font-size:14px}
+[data-theme="dark"] .saved{background:rgba(201,138,18,.14);border-color:rgba(229,169,43,.45);color:#f1cf86}
+[data-theme="dark"] .saved b{color:#9fdcb9}
 .tag.brand{background:rgba(255,255,255,.92);color:var(--brand-2);border:1px solid var(--line);left:auto;right:8px}
 .pbody{padding:10px 10px 11px;display:flex;flex-direction:column;gap:7px;flex:1}
 .pname{font-weight:700;font-size:13.5px;line-height:1.3;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
@@ -303,10 +321,6 @@ html.nav-back .view.active{animation-name:viewBack}
 footer{background:var(--brand);color:#b9d6c5;margin-top:24px;padding:26px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:13px;line-height:1.8}
 footer .wrap{display:flex;flex-direction:column;gap:4px}
 footer strong{color:#fff;font-size:15px}
-footer .seo-links{display:flex;flex-direction:column;gap:2px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.7}
-footer .seo-links .sl-h{color:#fff;font-weight:800;margin-top:6px}
-footer .seo-links a{font-weight:600;color:#d7ebdf}
-
 footer a{color:#fff;text-decoration:none;font-weight:700}
 
 
@@ -567,7 +581,7 @@ body.festive .hero{padding-top:24px}
       <div class="hero-eyebrow">Welcome to Quality Wala</div>
       <div class="hero-title">Everything from our shop, delivered in Aklera</div>
       <div class="hero-sub">Pick from our aisles, add to cart and send your order on WhatsApp.</div>
-      <div class="hero-pills"><span class="hero-pill">Home delivery</span><span class="hero-pill">Shop pickup</span><span class="hero-pill">Cash / UPI</span></div>
+      <div class="hero-pills"><span class="hero-pill">Home delivery</span><span class="hero-pill">Shop pickup</span><span class="hero-pill">Pay by UPI</span></div>
     </div></div></div>
     <div class="wrap" id="home-body"></div>
   </div>
@@ -589,17 +603,18 @@ body.festive .hero{padding-top:24px}
           <label class="choice"><input type="radio" name="fulfilment" value="Pickup from shop" onchange="toggleAddress()"><span>Pickup<small>Collect from the shop</small></span></label>
         </div>
         <div id="address-fields" style="display:flex;flex-direction:column;gap:12px">
-          <div class="field" id="f-address"><label for="c-address">Delivery address</label><textarea id="c-address" name="address" autocomplete="street-address" maxlength="300" placeholder="House no., street, area"></textarea><div class="ferr">Please enter your delivery address</div></div>
+          <div class="field" id="f-address"><label for="c-address">Delivery address <span class="opt">(optional)</span></label><textarea id="c-address" name="address" autocomplete="street-address" maxlength="300" placeholder="House no., street, area — or share it on WhatsApp later"></textarea></div>
           <div class="field"><label for="c-landmark">Landmark <span class="opt">(optional)</span></label><input id="c-landmark" name="landmark" maxlength="100" placeholder="Near temple, school, etc."></div>
         </div>
         <div class="fine" id="pickup-note" style="display:none">Pickup from: Shop No. 6, Agrawal Dharamshala, Ridhi Sidhi Nagar, Aklera. We'll message you on WhatsApp when it's ready.</div>
       </div>
       <div class="fcard">
         <h3>Payment</h3>
-        <div class="choices">
-          <label class="choice"><input type="radio" name="payment" value="Cash" checked><span>Cash<small>Pay on delivery / pickup</small></span></label>
-          <label class="choice"><input type="radio" name="payment" value="UPI"><span>UPI<small>Pay on delivery / pickup</small></span></label>
-        </div>
+        <ol class="payflow">
+          <li><span><b>Place your order</b> on WhatsApp — no payment yet</span></li>
+          <li><span><b>We confirm</b> stock and your final bill</span></li>
+          <li><span><b>Pay by UPI</b> and send us the payment screenshot</span></li>
+        </ol>
       </div>
       <div class="fcard">
         <div class="field"><label for="c-note">Note for the shop <span class="opt">(optional)</span></label><textarea id="c-note" name="note" maxlength="300" placeholder="Any special request?"></textarea></div>
@@ -608,7 +623,6 @@ body.festive .hero{padding-top:24px}
       <div class="fcard">
         <h3>Order summary</h3>
         <div class="sline"><span id="sum-items">0 items</span><span id="sum-subtotal">₹0</span></div>
-        <div class="sline"><span>Delivery</span><span id="sum-delivery">Free</span></div>
         <div class="sline total"><span>Estimated total</span><span id="sum-total">₹0</span></div>
         <div class="fine">The shop confirms the final bill on WhatsApp after checking stock.</div>
       </div>
@@ -620,7 +634,7 @@ body.festive .hero{padding-top:24px}
     <h1>Almost done!</h1>
     <div class="oid" id="done-id"></div>
     <p>WhatsApp should now be open with your order filled in. <b>Tap Send in WhatsApp</b> to confirm it with the shop.</p>
-    <div class="steps"><div><b>1</b>Send the message in WhatsApp</div><div><b>2</b>The shop confirms stock and the final bill</div><div><b>3</b><span id="done-step3">We deliver to your address</span></div></div>
+    <div class="steps"><div><b>1</b>Send the message in WhatsApp</div><div><b>2</b>The shop confirms stock and the final bill</div><div><b>3</b>Pay by UPI and send the payment screenshot</div><div><b>4</b><span id="done-step3">We deliver your order</span></div></div>
     <a class="btn wa" id="done-wa" href="#" target="_blank" rel="noopener">WAICON Open WhatsApp again</a>
     <button class="btn-out" onclick="navigate({view:'home'})">Continue shopping</button>
   </div></div></div>
@@ -638,15 +652,14 @@ body.festive .hero{padding-top:24px}
   <span><a href="tel:+919261134567">+91 92611-34567</a> · <a href="https://wa.me/919261134567" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://instagram.com/qualitywala.aklera" target="_blank" rel="noopener">@qualitywala.aklera</a></span>
   <span><a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
   <!--SEO-LINKS-->
+  <span style="opacity:.45;font-size:11px">Site version 15 Dec</span>
 </div></footer>
 
 <script>
 // ── SETTINGS (edit these) ───────────────────────────────
 const SHEET_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQqJcZ0lU0OA7qbeG6HmiUTN0-0TpQwY6pW6OnuE5sqKbpt_MF4jBfPVaehPdRAL77OFYtWTO-Y5Ozk/pub?output=csv';
 const WA_NUMBER = '919261134567';   // shop WhatsApp number, with 91, no +
-const MIN_ORDER = 150;              // minimum order in ₹
-const FREE_DELIVERY = 500;          // home delivery is free from this order value
-const DELIVERY_FEE = 35;            // home delivery charge below FREE_DELIVERY
+const MIN_ORDER = 500;              // minimum order in ₹
 const PAGE = 24;                    // products shown at a time (more load on scroll)
 
 // Aisles in the order shown on the home screen. The name must match the Category column exactly.
@@ -735,23 +748,26 @@ function parseCSV(text) {
 const split = s => (s || '').split(',').map(x => x.trim()).filter(Boolean);   // names never contain commas
 const pick = (list, i) => list.length === 1 ? list[0] : (list[i] || '');
 
-// Finds each column by its header name, so columns can be added or moved in the sheet.
-// Every row comes out in one fixed order: name, category, filters, brands, stock, price, size, image, brand name, offer price.
-function sheetRows(text) {
-  const all = parseCSV(text).map(r => r.map(x => (x || '').trim()));
-  const head = (all[0] || []).map(x => x.toLowerCase());
-  const col = (tests, fallback) => { for (const t of tests) { const i = head.findIndex(t); if (i >= 0) return i; } return fallback; };
-  const at = [
-    col([x => x.includes('product')], 0), col([x => x.includes('categor')], 1), col([x => x.includes('filter')], 2),
-    col([x => x === 'brands' || x === 'brand'], 3), col([x => x.includes('stock')], 4),
-    col([x => x === 'price' || x === 'mrp' || x === 'price (₹)'], 5), col([x => x.includes('weight') || x.includes('size')], 6),
-    col([x => x.includes('image') || x.includes('photo')], 7), col([x => x.includes('brand name')], 8), col([x => x.includes('offer')], -1)
-  ];
-  return all.slice(1).map(r => at.map(i => i >= 0 ? (r[i] || '') : ''));
+// Find columns by their header names, so adding/moving a column in the sheet doesn't break the site.
+function columns(hdr) {
+  const H = hdr.map(x => (x || '').trim().toLowerCase());
+  const find = (re, not) => H.findIndex(x => re.test(x) && !(not && not.test(x)));
+  const C = { name: 0, cat: 1, filt: 2, brand: 3, stock: 4, price: 5, size: 6, img: 7, oldBrand: -1, offer: -1 };
+  const set = (k, i) => { if (i >= 0) C[k] = i; };
+  set('name', find(/^(product\s*)?name/, /brand/)); set('cat', find(/categor|aisle/)); set('filt', find(/filter/));
+  set('brand', find(/^brands?$/)); set('oldBrand', find(/brand\s*name/)); set('stock', find(/stock/));
+  set('price', find(/price|mrp/, /offer|sale|sell|discount|deal|special/)); set('size', find(/weight|size|qty|quantity/));
+  set('img', find(/image|photo|picture|img/));
+  C.offer = find(/offer|sale|sell|discount|deal|special|our\s*price|new\s*price/);
+  if (C.offer < 0 && H.length > C.price + 1 && !Object.values(C).includes(C.price + 1)) C.offer = C.price + 1;   // the column right of Price
+  return C;
 }
-const money = s => { const m = (s || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 0; };
+const num = s => { const m = (s || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 0; };
+const offPct = v => v.mrp > v.price && v.price > 0 ? Math.max(1, Math.round((v.mrp - v.price) / v.mrp * 100)) : 0;
+
 function build(text) {
-  const rows = sheetRows(text);
+  const all = parseCSV(text); const K = columns(all[0] || []);
+  const rows = all.slice(1).map(r => { r = r.map(x => (x || '').trim()); const c = []; c[0] = r[K.name]; c[1] = r[K.cat]; c[2] = r[K.filt]; c[3] = r[K.brand]; c[4] = r[K.stock]; c[5] = r[K.price]; c[6] = r[K.size]; c[7] = r[K.img]; c[8] = K.oldBrand >= 0 ? r[K.oldBrand] : ''; c[9] = K.offer >= 0 ? r[K.offer] : ''; return c.map(x => x || ''); });
   const byKey = {}; const prods = []; const baskets = [];
   for (const c of rows) {
     const name = c[0]; const cats = split(c[1]);
@@ -762,11 +778,14 @@ function build(text) {
     }
     if (!name || !cats.length) continue;
     const filters = split(c[2]);
-    const brand = c[3] || c[8] || '';
+    const okB = x => x && x.length <= 40 && !/https?:|\/\/|\.(jpe?g|png|webp|gif)\b|cloudinary/i.test(x);   // never show a link as a brand
+    const brand = okB(c[3]) ? c[3] : okB(c[8]) ? c[8] : '';
     const stock = (c[4] || '').toLowerCase();
     const inStock = stock === 'yes' || stock === 'y' || stock === 'true';
-    const mrp = money(c[5]), offer = money(c[9]);
-    const price = offer > 0 && (!mrp || offer < mrp) ? offer : mrp;   // offer price wins when it is lower
+    const pm = (c[5] || '').replace(/[₹\s,]/g, '').match(/\d+(\.\d+)?/);
+    let price = pm ? parseFloat(pm[0]) : 0, mrp = 0;
+    const offer = num(c[9]);
+    if (offer > 0 && price > 0 && offer < price) { mrp = price; price = offer; }   // discounted: sheet Price = MRP, new column = selling price
     const size = c[6] || '';
     const img = /^https?:\/\//i.test(c[7] || '') ? c[7] : '';
     const places = cats.map((a, i) => [a, pick(filters, i)]);
@@ -775,7 +794,7 @@ function build(text) {
     if (!p) { p = byKey[key] = { id: prods.length, name, brand, img, variants: [], places }; prods.push(p); }
     if (!p.img && img) p.img = img;
     if (!p.brand && brand) p.brand = brand;
-    if (!p.variants.some(v => v.size === size && v.price === price)) p.variants.push({ size, price, mrp: price < mrp ? mrp : 0, inStock });
+    if (!p.variants.some(v => v.size === size && v.price === price)) p.variants.push({ size, price, inStock, mrp });
     else if (inStock) p.variants.find(v => v.size === size && v.price === price).inStock = true;
   }
   const aisles = {}; const brands = {};
@@ -1016,7 +1035,9 @@ function paintCard(el, p, ticked) {
   } else sizes.hidden = true;
   const pr = el.querySelector('.price');
   pr.className = 'price' + (v.price > 0 ? '' : ' ask');
-  pr.innerHTML = v.price > 0 ? `${rupees(v.price)}${v.mrp ? ` <s style="opacity:.55;font-weight:600;font-size:.8em">${rupees(v.mrp)}</s>` : ''}${p.variants.length === 1 && v.size ? `<small>${h(v.size)}</small>` : ''}` : 'Ask price';
+  pr.innerHTML = v.price > 0 ? `${p.variants.length === 1 && v.size ? `<small>${h(v.size)}</small>` : ''}${rupees(v.price)}${offPct(v) ? `<span class="was">${rupees(v.mrp)}</span>` : ''}` : 'Ask price';
+  const pim = el.querySelector('.pimg'), pct = v.inStock ? offPct(v) : 0; let ob = pim.querySelector('.off');
+  if (pct) { if (!ob) { ob = document.createElement('span'); ob.className = 'off'; pim.prepend(ob); } ob.innerHTML = `${pct}% <small>OFF</small>`; } else if (ob) ob.remove();
   const ctl = el.querySelector('.ctl');
   const k = cartKey(p.name, v.size, v.price), q = (cart[k] || {}).qty || 0;
   if (!v.inStock) ctl.innerHTML = '<span class="addbtn dis">Out</span>';
@@ -1032,7 +1053,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const v = p.variants[sel[p.id]]; if (!v || !v.inStock) return;
   const k = cartKey(p.name, v.size, v.price);
-  if (b.dataset.act === 'add') { cart[k] = { name: p.name, size: v.size, price: v.price, qty: 1, img: p.img }; flyToCart(c); }
+  if (b.dataset.act === 'add') { cart[k] = { name: p.name, size: v.size, price: v.price, mrp: v.mrp || 0, qty: 1, img: p.img }; flyToCart(c); }
   else if (b.dataset.act === 'inc') cart[k].qty++;
   else if (b.dataset.act === 'dec') { cart[k].qty--; if (cart[k].qty <= 0) delete cart[k]; }
   else if (b.dataset.act === 'qty') {
@@ -1189,6 +1210,7 @@ function cartKey(name, size, price) { return size ? `${name}||${size}` : `${name
 const sizeLabel = i => i.size || (i.price > 0 ? `${rupees(i.price)} pack` : '');
 const cartItems = () => Object.values(cart);
 const cartTotal = () => cartItems().reduce((s, i) => s + i.price * i.qty, 0);
+const cartSaved = () => cartItems().reduce((s, i) => s + (offPct(i) ? (i.mrp - i.price) * i.qty : 0), 0);
 const cartCount = () => cartItems().reduce((s, i) => s + i.qty, 0);
 function saveCart() { store.set('qw_cart', cart); updateCartUI(); if (cur.view === 'cart') renderCart(true); }
 function syncCart(announce) {
@@ -1204,7 +1226,7 @@ function syncCart(announce) {
       it.price = basketPrice(it); it.size = plural(it.items.reduce((s, x) => s + x.qty, 0), 'item', 'items') + ' each';
       return;
     }
-    const v = index[k]; if (!v || !v.inStock) { removed.push(it.name); delete cart[k]; } else { it.price = v.price; it.img = imgOf[k] || ''; }
+    const v = index[k]; if (!v || !v.inStock) { removed.push(it.name); delete cart[k]; } else { it.price = v.price; it.mrp = v.mrp || 0; it.img = imgOf[k] || ''; }
   });
   store.set('qw_cart', cart); updateCartUI();
   if (removed.length && announce !== false) toast(`Removed (now out of stock): ${removed.slice(0, 2).join(', ')}${removed.length > 2 ? '…' : ''}`);
@@ -1237,14 +1259,15 @@ function renderCart(update) {
     `<div class="cart-list">${items.map(([k, i], n) => `
       <div class="citem${update ? '' : ' rise'}" style="--i:${n}" data-key="${h(k)}">
         <div class="c-img">${i.type === 'basket' && !i.basket.img ? SVG_BASKET : i.img ? `<img src="${h(thumb(i.img, 120))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=I.bag">` : I.bag}</div>
-        <div class="c-info"><div class="c-name">${h(i.name)}</div>${i.type === 'basket' ? basketSummary(i) : `<div class="c-meta">${h(sizeLabel(i))}${i.price > 0 ? ' · ' + rupees(i.price) + ' each' : ' · price to confirm'}</div>`}${i.price > 0 ? `<div class="c-line">${rupees(i.price * i.qty)}</div>` : ''}</div>
+        <div class="c-info"><div class="c-name">${h(i.name)}</div>${i.type === 'basket' ? basketSummary(i) : `<div class="c-meta">${h(sizeLabel(i))}${i.price > 0 ? ' · ' + rupees(i.price) + ' each' + (offPct(i) ? ` <s>${rupees(i.mrp)}</s>` : '') : ' · price to confirm'}</div>`}${i.price > 0 ? `<div class="c-line">${rupees(i.price * i.qty)}</div>` : ''}</div>
         <div class="c-step"><button data-c="dec" aria-label="Remove one">−</button><button class="qn" data-c="qty" aria-label="Type quantity">${i.qty}</button><button data-c="inc" aria-label="Add one">+</button></div>
       </div>`).join('')}</div>
     <button class="link-danger" onclick="clearCart()">Empty cart</button>
     <div class="summary">
       <div class="minbar"><div class="mb-top"><span>Minimum order ${rupees(MIN_ORDER)}</span><span>${rupees(total)} / ${rupees(MIN_ORDER)}</span></div>
         <div class="mb-track"><div class="mb-fill" id="mb-fill" style="width:${update ? pct : 0}%"></div></div>
-        <div class="mb-msg${ok ? ' good' : ''}">${!ok ? `Add ${rupees(MIN_ORDER - total)} more to place your order` : total >= FREE_DELIVERY ? 'Free home delivery unlocked 🎉' : `Add ${rupees(FREE_DELIVERY - total)} more for free home delivery (else ${rupees(DELIVERY_FEE)})`}</div></div>
+        <div class="mb-msg${ok ? ' good' : ''}">${ok ? 'Minimum order reached — you can place your order.' : `Add ${rupees(MIN_ORDER - total)} more to place your order`}</div></div>
+      ${cartSaved() > 0 ? `<div class="saved"><span>🏷️ You save on offers</span><b>${rupees(cartSaved())}</b></div>` : ''}
       <div class="tot"><span>Estimated total</span><b>${rupees(total)}</b></div>
       <button class="btn" onclick="navigate({view:'checkout'})" ${ok ? '' : 'disabled'}>Continue to checkout ${I.chev}</button>
     </div>`;
@@ -1273,13 +1296,11 @@ function showCheckout() {
   }
   f.dataset.filled = '1'; toggleAddress();
   $('sum-items').textContent = plural(cartCount(), 'item', 'items');
-  $('sum-subtotal').textContent = rupees(cartTotal()); updateTotals();
+  $('sum-subtotal').textContent = rupees(cartTotal()); $('sum-total').textContent = rupees(cartTotal());
   show('v-checkout');
 }
 const getRadio = n => { const r = $('checkout-form').querySelector(`input[name=${n}]:checked`); return r ? r.value : ''; };
-function deliveryFee() { return getRadio('fulfilment') === 'Home delivery' && cartTotal() < FREE_DELIVERY ? DELIVERY_FEE : 0; }
-function updateTotals() { const fee = deliveryFee(); $('sum-delivery').textContent = fee ? rupees(fee) : 'Free'; $('sum-total').textContent = rupees(cartTotal() + fee); }
-function toggleAddress() { const d = getRadio('fulfilment') === 'Home delivery'; $('address-fields').style.display = d ? 'flex' : 'none'; $('pickup-note').style.display = d ? 'none' : 'block'; if ($('sum-delivery')) updateTotals(); }
+function toggleAddress() { const d = getRadio('fulfilment') === 'Home delivery'; $('address-fields').style.display = d ? 'flex' : 'none'; $('pickup-note').style.display = d ? 'none' : 'block'; }
 function normalisePhone(raw) { let d = String(raw).replace(/\D/g, ''); if (d.length === 12 && d.startsWith('91')) d = d.slice(2); if (d.length === 11 && d.startsWith('0')) d = d.slice(1); return /^[6-9]\d{9}$/.test(d) ? d : null; }
 function makeOrderId() { const d = new Date(); const ymd = String(d.getFullYear()).slice(2) + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0'); return `QW${ymd}-${Math.floor(1000 + Math.random() * 9000)}`; }
 function placeOrder(e) {
@@ -1288,17 +1309,17 @@ function placeOrder(e) {
   if (!items.length || cartTotal() < MIN_ORDER) { navigate({ view: 'cart' }, { replace: true }); return; }
   const name = $('c-name').value.trim(), phone = normalisePhone($('c-phone').value), fulfilment = getRadio('fulfilment');
   const delivery = fulfilment === 'Home delivery', address = $('c-address').value.trim(), landmark = $('c-landmark').value.trim();
-  const payment = getRadio('payment'), note = $('c-note').value.trim();
-  const checks = [['f-name', name.length >= 2], ['f-phone', !!phone], ['f-address', !delivery || address.length >= 5]];
+  const payment = 'UPI after confirmation', note = $('c-note').value.trim();
+  const checks = [['f-name', name.length >= 2], ['f-phone', !!phone]];
   let bad = null;
   checks.forEach(([id, ok]) => { $(id).classList.remove('invalid'); if (!ok) { void $(id).offsetWidth; $(id).classList.add('invalid'); if (!bad) bad = id; } });
   if (bad) { const el = $(bad).querySelector('input,textarea'); el.focus(); el.scrollIntoView({ block: 'center' }); return; }
   if ($('c-remember').checked) store.set('qw_customer', { name, phone, fulfilment, address, landmark, payment }); else store.del('qw_customer');
-  const orderId = makeOrderId(), fee = deliveryFee(), total = cartTotal() + fee;
+  const orderId = makeOrderId(), total = cartTotal();
   const lines = items.map((i, n) => i.type === 'basket' ? basketLines(i, n) : `${n + 1}. ${i.name}${sizeLabel(i) ? ' – ' + sizeLabel(i) : ''} × ${i.qty}` + (i.price > 0 ? ` = ${rupees(i.price * i.qty)}` : ' (price to confirm)'));
   let msg = `🛒 *Quality Wala – New Order*\nOrder No: *${orderId}*\n\n*Name:* ${name}\n*Mobile:* ${phone}\n*${delivery ? 'Delivery' : 'Pickup'}:* ${fulfilment}\n`;
-  if (delivery) { msg += `*Address:* ${address}\n`; if (landmark) msg += `*Landmark:* ${landmark}\n`; }
-  msg += `*Payment:* ${payment} (on ${delivery ? 'delivery' : 'pickup'})\n\n*Items (${cartCount()}):*\n${lines.join('\n')}\n${fee ? `\nDelivery charge: ${rupees(fee)}` : ''}\n*Estimated total: ${rupees(total)}*\n`;
+  if (delivery) { msg += address ? `*Address:* ${address}\n` : `*Address:* Will share on WhatsApp\n`; if (address && landmark) msg += `*Landmark:* ${landmark}\n`; }
+  msg += `*Payment:* UPI — I'll pay after you confirm the order and send the screenshot\n\n*Items (${cartCount()}):*\n${lines.join('\n')}\n\n*Estimated total: ${rupees(total)}*\n`;
   if (note) msg += `\n*Note:* ${note}\n`;
   msg += `\n_(Final bill will be confirmed by the shop after checking stock)_`;
   const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
@@ -1317,7 +1338,7 @@ function showDone() {
   const last = store.get('qw_last_order', null);
   if (!last) { renderHome(); show('v-home'); return; }
   $('done-id').textContent = `Order No: ${last.id}`; $('done-wa').href = last.waUrl;
-  $('done-step3').textContent = last.delivery ? 'We deliver to your address' : 'Collect your order from the shop';
+  $('done-step3').textContent = last.delivery ? 'We deliver your order' : 'Collect your order from the shop';
   show('v-done');
 }
 $('checkout-form').addEventListener('input', e => { const f = e.target.closest('.field'); if (f) f.classList.remove('invalid'); });
@@ -1731,6 +1752,9 @@ document.querySelectorAll('.back').forEach(b => { if (b.innerHTML === 'BACKICON'
 if (FESTIVE) setupFestive();
 updateCartUI();
 loadData();
+</script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
 </script>
 </body>
 </html>

@@ -19,6 +19,6 @@
 - Don't delete `site/google3777f66685259d19.html` — it keeps the site verified with Google.
 
 ## Sheet columns the build reads
-Product Name · Category · Filters · Brands · Stock available (Yes/No) · Price · Weight · Image link · Brand Name
+Product Name · Category · Filters · Brands · Stock available (Yes/No) · Price · Offer price · Weight · Image link (columns are found by their heading, so order doesn't matter)
 
 Products **with a price and an image** go into the Merchant Center feed. Products missing either still get a page.
