@@ -581,7 +581,7 @@ body.festive .hero{padding-top:24px}
       <div class="hero-eyebrow">Welcome to Quality Wala</div>
       <div class="hero-title">Everything from our shop, delivered in Aklera</div>
       <div class="hero-sub">Pick from our aisles, add to cart and send your order on WhatsApp.</div>
-      <div class="hero-pills"><span class="hero-pill">Home delivery</span><span class="hero-pill">Shop pickup</span><span class="hero-pill">Pay by UPI</span></div>
+      <div class="hero-pills"><span class="hero-pill">Home delivery · Aklera only</span><span class="hero-pill">Shop pickup</span><span class="hero-pill">Pay by UPI</span></div>
     </div></div></div>
     <div class="wrap" id="home-body"></div>
   </div>
@@ -604,6 +604,8 @@ body.festive .hero{padding-top:24px}
         </div>
         <div id="address-fields" style="display:flex;flex-direction:column;gap:12px">
           <div class="field" id="f-address"><label for="c-address">Delivery address <span class="opt">(optional)</span></label><textarea id="c-address" name="address" autocomplete="street-address" maxlength="300" placeholder="House no., street, area — or share it on WhatsApp later"></textarea></div>
+          <div class="field" id="f-pin"><label for="c-pin">PIN code</label><input id="c-pin" name="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="326033"><div class="ferr" id="pin-err">Please enter your 6-digit PIN code</div></div>
+          <div class="fine"><b>Home delivery is available only in Aklera (PIN 326033).</b> Not in Aklera? Please don't order here — we can't deliver outside.</div>
           <div class="field"><label for="c-landmark">Landmark <span class="opt">(optional)</span></label><input id="c-landmark" name="landmark" maxlength="100" placeholder="Near temple, school, etc."></div>
         </div>
         <div class="fine" id="pickup-note" style="display:none">Pickup from: Shop No. 6, Agrawal Dharamshala, Ridhi Sidhi Nagar, Aklera. We'll message you on WhatsApp when it's ready.</div>
@@ -660,6 +662,7 @@ body.festive .hero{padding-top:24px}
 const SHEET_CSV = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQqJcZ0lU0OA7qbeG6HmiUTN0-0TpQwY6pW6OnuE5sqKbpt_MF4jBfPVaehPdRAL77OFYtWTO-Y5Ozk/pub?output=csv';
 const WA_NUMBER = '919261134567';   // shop WhatsApp number, with 91, no +
 const MIN_ORDER = 500;              // minimum order in ₹
+const SERVICE_PIN = '326033';       // home delivery only in Aklera
 const PAGE = 24;                    // products shown at a time (more load on scroll)
 
 // Aisles in the order shown on the home screen. The name must match the Category column exactly.
@@ -1290,7 +1293,7 @@ function showCheckout() {
   const saved = store.get('qw_customer', null), f = $('checkout-form');
   if (saved && !f.dataset.filled) {
     $('c-name').value = saved.name || ''; $('c-phone').value = saved.phone || '';
-    $('c-address').value = saved.address || ''; $('c-landmark').value = saved.landmark || '';
+    $('c-address').value = saved.address || ''; $('c-pin').value = saved.pin || ''; $('c-landmark').value = saved.landmark || '';
     if (saved.fulfilment) { const r = f.querySelector(`input[name=fulfilment][value="${saved.fulfilment}"]`); if (r) r.checked = true; }
     if (saved.payment) { const r = f.querySelector(`input[name=payment][value="${saved.payment}"]`); if (r) r.checked = true; }
   }
@@ -1310,15 +1313,17 @@ function placeOrder(e) {
   const name = $('c-name').value.trim(), phone = normalisePhone($('c-phone').value), fulfilment = getRadio('fulfilment');
   const delivery = fulfilment === 'Home delivery', address = $('c-address').value.trim(), landmark = $('c-landmark').value.trim();
   const payment = 'UPI after confirmation', note = $('c-note').value.trim();
-  const checks = [['f-name', name.length >= 2], ['f-phone', !!phone]];
+  const pin = $('c-pin').value.replace(/\D/g, '');
+  $('pin-err').textContent = pin.length !== 6 ? 'Please enter your 6-digit PIN code' : 'Sorry, home delivery is only in Aklera (PIN 326033). You can choose Pickup if you are nearby.';
+  const checks = [['f-name', name.length >= 2], ['f-phone', !!phone], ['f-pin', !delivery || pin === SERVICE_PIN]];
   let bad = null;
   checks.forEach(([id, ok]) => { $(id).classList.remove('invalid'); if (!ok) { void $(id).offsetWidth; $(id).classList.add('invalid'); if (!bad) bad = id; } });
   if (bad) { const el = $(bad).querySelector('input,textarea'); el.focus(); el.scrollIntoView({ block: 'center' }); return; }
-  if ($('c-remember').checked) store.set('qw_customer', { name, phone, fulfilment, address, landmark, payment }); else store.del('qw_customer');
+  if ($('c-remember').checked) store.set('qw_customer', { name, phone, fulfilment, address, pin, landmark, payment }); else store.del('qw_customer');
   const orderId = makeOrderId(), total = cartTotal();
   const lines = items.map((i, n) => i.type === 'basket' ? basketLines(i, n) : `${n + 1}. ${i.name}${sizeLabel(i) ? ' – ' + sizeLabel(i) : ''} × ${i.qty}` + (i.price > 0 ? ` = ${rupees(i.price * i.qty)}` : ' (price to confirm)'));
   let msg = `🛒 *Quality Wala – New Order*\nOrder No: *${orderId}*\n\n*Name:* ${name}\n*Mobile:* ${phone}\n*${delivery ? 'Delivery' : 'Pickup'}:* ${fulfilment}\n`;
-  if (delivery) { msg += address ? `*Address:* ${address}\n` : `*Address:* Will share on WhatsApp\n`; if (address && landmark) msg += `*Landmark:* ${landmark}\n`; }
+  if (delivery) { msg += address ? `*Address:* ${address}, Aklera – ${pin}\n` : `*Address:* Will share on WhatsApp (PIN ${pin})\n`; if (address && landmark) msg += `*Landmark:* ${landmark}\n`; }
   msg += `*Payment:* UPI — I'll pay after you confirm the order and send the screenshot\n\n*Items (${cartCount()}):*\n${lines.join('\n')}\n\n*Estimated total: ${rupees(total)}*\n`;
   if (note) msg += `\n*Note:* ${note}\n`;
   msg += `\n_(Final bill will be confirmed by the shop after checking stock)_`;

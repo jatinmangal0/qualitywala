@@ -319,7 +319,7 @@ function describe(p, v) {
   const packs = p.priced.length > 1 ? ` Available in ${p.priced.length} packs: ${p.priced.map(x => x.size ? `${x.size} at ${rupees(x.price)}` : rupees(x.price)).join(', ')}.` : '';
   const one = v ? ` This pack: ${[v.size, v.price ? rupees(v.price) + (v.mrp ? ` (MRP ${rupees(v.mrp)})` : '') : ''].filter(Boolean).join(', ')}.` : '';
   return `${p.name}${p.brand && !p.name.toLowerCase().startsWith(p.brand.toLowerCase()) ? ` by ${p.brand}` : ''} – ${kind}${p.brand ? ` from ${p.brand}` : ''}, in the ${p.aisle}${hi} section at Quality Wala, a grocery and snacks shop in ${SHOP.town}, ${SHOP.district} (${SHOP.state}).${one}${packs} `
-    + `Order on qualitywala.co.in or WhatsApp for home delivery in ${SHOP.town} within 0–2 days (free home delivery), or pick up from the shop. Pay by UPI once the shop confirms your order.`;
+    + `Home delivery only in ${SHOP.town} (PIN ${SHOP.pin}), not available outside ${SHOP.town}. Order on qualitywala.co.in or WhatsApp for delivery within 0–2 days (free home delivery), or pick up from the shop. Pay by UPI once the shop confirms your order.`;
 }
 
 // ── 4. PRODUCT PAGE ────────────────────────────────────
@@ -351,7 +351,7 @@ function productPage(p, D) {
   const varBtns = p.variants.map((v, i) => `<button type="button" class="var${v === first ? ' sel' : ''}${v.inStock ? '' : ' oos'}" data-size="${esc(v.size)}" data-label="${esc(v.label)}" data-price="${v.price}" data-mrp="${v.mrp || 0}" data-stock="${v.inStock ? 1 : 0}"><b>${esc(v.label || 'Standard')}</b><span>${v.price > 0 ? rupees(v.price) : 'Ask price'}</span></button>`).join('');
   const related = sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && x.places.some(pl => pl[1] === p.filter))).slice(0, 10);
   const relatedMore = related.length < 10 ? sortCards(D.aisleList.find(a => a.name === p.aisle).items.filter(x => x !== p && !related.includes(x))).slice(0, 10 - related.length) : [];
-  const waText = v => `Hi Quality Wala, I want to order: ${p.name}${v && v.size ? ' ' + v.size : ''}${v && v.price ? ' (' + rupees(v.price) + ')' : ''}`;
+  const waText = v => `Hi Quality Wala, I want to order: ${p.name}${v && v.size ? ' ' + v.size : ''}${v && v.price ? ' (' + rupees(v.price) + ')' : ''}\n\nMy name: \nMy address in Aklera (with PIN): `;
   const others = p.places.slice(1).map(([a]) => `<a href="/c/${D.aisleSlug[a]}/">${esc(a)}</a>`);
 
   return head({ title, desc, url: p.url, image: p.img ? thumb(p.img, 800) : '', jsonld: [productLD, crumbsLD(crumbs)] }) + `
@@ -369,7 +369,7 @@ ${crumbsHTML(crumbs)}
       <a class="btn wa" id="wa" href="https://wa.me/${SHOP.wa}?text=${encodeURIComponent(waText(first))}" target="_blank" rel="noopener">${ICON.wa} Order on WhatsApp</a>
     </div>
     <div class="info">
-      <span><b>Free home delivery in Aklera</b> · Shop pickup · Pay by UPI</span>
+      <span><b>Free delivery, only in Aklera (PIN ${SHOP.pin})</b> · We cannot deliver outside Aklera · Shop pickup · Pay by UPI</span>
       <span>Minimum order ${rupees(SHOP.minOrder)}. Pay by UPI after the shop confirms your order. <a href="/delivery-and-returns/">Delivery &amp; returns</a></span>
       <span><a href="${SHOP.maps}" target="_blank" rel="noopener">${SHOP.street}, ${SHOP.town}</a> · <a href="tel:${SHOP.phone}">${SHOP.phoneShow}</a></span>
     </div>
@@ -516,7 +516,7 @@ ${crumbsHTML([['Home', SITE + '/'], ['Delivery & returns', url]])}
 <p class="sub">Quality Wala, ${SHOP.street}, ${SHOP.town} · Last updated ${new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
 <div class="info" style="font-size:14.5px;color:#334139;gap:8px">
   <b style="font-size:16px">Delivery</b>
-  <span>• We deliver to homes in ${SHOP.town} (PIN ${SHOP.pin}).</span>
+  <span>• We deliver <b>only</b> to homes in ${SHOP.town} (PIN ${SHOP.pin}). We cannot deliver to any other town, district or state.</span>
   <span>• Orders are delivered within 0–2 days, usually the same day.</span>
   <span>• Minimum order: ${rupees(SHOP.minOrder)}.</span>
   <span>• Home delivery is <b>free</b>.</span>
