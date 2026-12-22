@@ -32,11 +32,32 @@ const SHOP = {
   minOrder: 500,
   pin: '326033',
 };
+// ── AISLE RULES (worked out from the sheet, no sheet changes needed) ──
+const RENAMED = { 'Churan & Mukhwas': 'Mukhwas & Digestives' };
+const MUKHWAS = 'Mukhwas & Digestives', ZERO = 'Zero Sugar', TEN = '10 ka Dum';
+const MUKHWAS_SUBS = ['Supari', 'Saunf & Mixture', 'Gata Gat', 'Digestives'];
+function mukhwasSub(name, filter) {
+  if (MUKHWAS_SUBS.includes(filter)) return filter;   // typed in the sheet's Filters column: that wins
+  if (/supari/i.test(name)) return 'Supari';
+  if (/gata?[\s-]*gat|\bgat\b/i.test(name)) return 'Gata Gat';
+  if (/so?nff|saunf|sauf|mukhwas|mixture|\bmix\b|dhana ?dal|gulab special|elaichi|pass pass|paan/i.test(name)) return 'Saunf & Mixture';
+  if (/hajmola|hazma|hazam|pachak|harad|churan|digest|h(ee)?ing\b/i.test(name)) return 'Digestives';
+  return 'Gata Gat';   // goli, wati, tikiya, imli and other tangy bites
+}
+const isZeroSugar = name => /zero[\s-]*sugar|sugar[\s-]*free|sugarless|\b(coke|pepsi|sprite)[\s-]*zero\b|\bdiet (coke|pepsi)\b/i.test(name);
+function addSpecialAisles(p) {
+  const main = p.places[0][0];
+  const add = a => { if (!p.places.some(x => x[0] === a)) p.places.push([a, main]); };
+  if (isZeroSugar(p.name)) add(ZERO);
+  if (p.variants.some(v => v.price === 10)) add(TEN);
+}
+
 // Same aisle list as the shop app (English name, Hindi name).
 const AISLES = [
+  ['10 ka Dum','10 का दम'], ['Zero Sugar','ज़ीरो शुगर'],
   ['Namkeen & Chips','नमकीन'], ['Chocolates & Toffees','चॉकलेट-टॉफी'], ['Ice-cream','आइसक्रीम'],
   ['Cold Drinks & Juice','ठंडा'], ['Biscuits & Cakes','बिस्किट'], ['Dairy','दूध-दही-पनीर'],
-  ['Mithai & Gajak','मिठाई'], ['Churan & Mukhwas','चूरन-मुखवास'], ['Noodles & Pasta','मैगी-पास्ता'],
+  ['Mithai & Gajak','मिठाई'], ['Mukhwas & Digestives','मुखवास-पाचक'], ['Noodles & Pasta','मैगी-पास्ता'],
   ['Frozen','फ्रोज़न'], ['Sauce & Pickle','सॉस-अचार'], ['Masale','मसाले'],
   ['Tea & Coffee','चाय-कॉफी'], ['Kirana & Baking','राशन'], ['Gifting','गिफ्ट']
 ];
@@ -113,7 +134,7 @@ function build(text) {
   const rows = sheetRows(text);
   const byName = new Map();
   for (const c of rows) {
-    const name = c[0]; const cats = split(c[1]);
+    const name = c[0]; const cats = split(c[1]).map(a => RENAMED[a] || a);
     if (!name || !cats.length) continue;
     if (/^basket\b/i.test(name) || cats.includes('Baskets')) continue;   // gift-basket packing rows
     const filters = split(c[2]);
@@ -129,7 +150,7 @@ function build(text) {
     if (!p) { p = { name, brand, img, variants: [], places: [] }; byName.set(key, p); }
     if (!p.img && img) p.img = img;
     if (!p.brand && brand) p.brand = brand;
-    cats.forEach((a, i) => { const f = pick(filters, i); if (!p.places.some(x => x[0] === a && x[1] === f)) p.places.push([a, f]); });
+    cats.forEach((a, i) => { const f = a === MUKHWAS ? mukhwasSub(name, pick(filters, i)) : pick(filters, i); if (!p.places.some(x => x[0] === a && x[1] === f)) p.places.push([a, f]); });
     const same = p.variants.find(v => v.size === size && v.price === price);
     if (!same) p.variants.push({ size, price, mrp: price < mrp ? mrp : 0, inStock });
     else if (inStock) same.inStock = true;
@@ -149,6 +170,7 @@ function build(text) {
     p.available = p.variants.some(v => v.inStock);
     p.priced = p.variants.filter(v => v.price > 0);
     p.aisle = p.places[0][0]; p.filter = p.places[0][1];
+    addSpecialAisles(p);
   }
   const aisles = new Map(), brands = new Map();
   for (const p of products) {
@@ -310,7 +332,7 @@ const KIND = {
   'Chips': 'chips', 'Mathri & Khakhra': 'khakhra / mathri', 'Frozen Snacks': 'frozen snack', 'Frozen Veg': 'frozen vegetable',
   'Sauce & Ketchup': 'sauce', 'Achar': 'pickle (achar)', 'Jam & Spreads': 'spread', 'Tea': 'tea', 'Coffee': 'coffee',
   'Gajak & Chikki': 'gajak / chikki', 'Mithai': 'mithai (Indian sweet)', 'Shrikhand': 'shrikhand', 'Pasta & Seviyan': 'pasta / seviyan',
-  'Noodles': 'instant noodles', 'Mukhwas & Supari': 'mukhwas', 'Churan': 'churan', 'Baking Items': 'baking ingredient',
+  'Noodles': 'instant noodles', 'Mukhwas & Supari': 'mukhwas', 'Churan': 'churan', 'Supari': 'supari', 'Saunf & Mixture': 'saunf mukhwas', 'Gata Gat': 'tangy digestive goli', 'Digestives': 'digestive churan', 'Baking Items': 'baking ingredient',
   'Dal & Rice': 'dal / rice', 'Dry Fruits & Seeds': 'dry fruit / seeds',
 };
 function describe(p, v) {
@@ -563,6 +585,8 @@ for (const p of D.products) write(`p/${p.slug}/index.html`, productPage(p, D));
 for (const a of D.aisleList) write(`c/${a.slug}/index.html`, listPage({ kind: 'c', ...a }, D));
 for (const b of D.brandList) write(`b/${b.slug}/index.html`, listPage({ kind: 'b', ...b }, D));
 write('products/index.html', allProductsPage(D));
+// Old address of the renamed aisle keeps working.
+write('c/churan-mukhwas/index.html', `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/c/mukhwas-digestives/"><link rel="canonical" href="${SITE}/c/mukhwas-digestives/"><a href="/c/mukhwas-digestives/">Mukhwas &amp; Digestives</a>`);
 const F = feed(D);
 write('merchant-feed.xml', F.out);
 write('sitemap.xml', sitemap(D));
